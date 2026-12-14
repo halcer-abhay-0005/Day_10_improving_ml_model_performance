@@ -1,0 +1,29 @@
+{
+  "chosen": "E7_svm_unweighted_c1",
+  "deployment_default": "B0_cnb",
+  "config": {
+    "model": "LinearSVC",
+    "C": 1.0,
+    "class_weight": null,
+    "vectorizer": "TF-IDF word 1-2, min_df=2",
+    "metadata": [
+      "channel",
+      "priority"
+    ]
+  },
+  "experiment_fingerprint": "94e0ba932414",
+  "selection_basis": "E7 passes the pre-registered rule on dev and replicates on all three fresh seeds; nested C tuning gave no reliable increment, so the default C=1 was retained. The locked test then failed to confirm the gain, so no deployment claim is made.",
+  "claim": "No reliable improvement is claimed. The unweighted LinearSVC's dev gain (+0.018, 95% CI 0.0003 to 0.0326) and the historical-test point estimate (+0.0227) are not confirmed by the locked fresh-seed test (-0.0032, 95% CI -0.0400 to +0.0322). Retain the Day 9 CNB as the safe default until a larger confirmatory test is available.",
+  "test_evidence_summary": {
+    "historical_final_macro_f1": 0.7797,
+    "historical_day9_macro_f1": 0.757,
+    "historical_delta": 0.0227,
+    "locked_baseline_macro_f1": 0.7452,
+    "locked_final_macro_f1": 0.742,
+    "locked_delta": -0.0032,
+    "locked_ci95": [
+      -0.04,
+      0.0322
+    ]
+  }
+}

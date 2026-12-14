@@ -1,0 +1,303 @@
+model,ticket_id,kind,category,pred,confidence,text
+E7_svm_unweighted_c1,345,two_topics,technical,billing,0.5705558535632078,hi the payment went through but shows unpaid and also sync stopped working after the update this is frustrating
+E7_svm_unweighted_c1,347,single_topic,shipping,technical,0.014757206001518475,the trakcing number does not update
+E7_svm_unweighted_c1,352,two_topics,technical,shipping,0.6895994050692532,urgent my order arrived damaged since the app crsahes when i oepn it kind regards
+E7_svm_unweighted_c1,356,vague,account,billing,0.4781408584992647,urgent nothing has changed since yesterday
+E7_svm_unweighted_c1,366,vague,technical,account,0.0008907084460173242,hi can someone look at my order
+E7_svm_unweighted_c1,379,single_topic,shipping,billing,0.1253508830670229,hi the order still says processing kind regards
+E7_svm_unweighted_c1,380,two_topics,account,technical,0.15945245428890886,hey there my package has not arrived since please add a teammate to our workspace thanks
+E7_svm_unweighted_c1,387,two_topics,technical,billing,0.7933860057660078,hey there notifications are not arrivnig since there is an unknown charge on my statement this is frustrating
+E7_svm_unweighted_c1,391,two_topics,account,shipping,0.722454054537115,hi i need to change the delivery address and also i cannot update my username kind regards
+E7_svm_unweighted_c1,392,vague,billing,shipping,0.33594769016848314,hello team it is still not working
+E7_svm_unweighted_c1,397,vague,billing,shipping,0.5080694643834585,urgent it is still not working
+E7_svm_unweighted_c1,403,two_topics,technical,shipping,0.25620413648847995,hi the export btuton deos nothing but first the delivery is a week ltae
+E7_svm_unweighted_c1,406,mislabeled,technical,shipping,0.2763065141798551,urgent the disconut code was not applied to my order since the delivery is a week late aasp please
+E7_svm_unweighted_c1,410,two_topics,technical,shipping,0.3646049960748128,ugrent i need to change the delivery address but first the site times out on login kind regards
+E7_svm_unweighted_c1,412,two_topics,technical,shipping,0.4313640990206611,i get an error on the checkout page and also the delivery is a week late please help
+E7_svm_unweighted_c1,418,single_topic,account,technical,0.04320508935410908,hey there my login details are not accepted this is frustrating
+E7_svm_unweighted_c1,420,single_topic,shipping,billing,0.06175252040247142,urgent the order still says processing
+E7_svm_unweighted_c1,424,two_topics,account,technical,0.49435473442901257,hey there search returns no results but first i did not receive the verification code thanks
+E7_svm_unweighted_c1,433,mislabeled,shipping,technical,1.9361112002816205,hello team i get an error on the checkout page asap please
+E7_svm_unweighted_c1,441,mislabeled,account,technical,0.0735971444573012,hey there please check my account and get back to me thanks
+E7_svm_unweighted_c1,442,single_topic,account,billing,0.16520221744803854,hey there my account is locked thanks
+E7_svm_unweighted_c1,459,two_topics,billing,shipping,1.151561983946558,urgent i need to change the delivery address and also i cannot find the reecipt in my email please help
+E7_svm_unweighted_c1,468,mislabeled,technical,billing,1.0587608568771265,my subscription renewed without notice asap please
+E7_svm_unweighted_c1,469,mislabeled,technical,shipping,0.7083107062153495,urgent my order arrived damaged thanks
+E7_svm_unweighted_c1,485,vague,account,billing,0.7991752333356029,hello team nothing has changed since yesterday this is frusrtating
+E7_svm_unweighted_c1,495,two_topics,technical,billing,0.3567502252184432,the site times out on login but first i cannot find the receipt in my email
+E7_svm_unweighted_c1,511,vague,account,billing,0.1742237153523137,good morning please check my account and get back to me please help
+E7_svm_unweighted_c1,519,two_topics,account,technical,0.32522470850726704,my login details are not accepted and also the app crashes when i open it kind regards
+E7_svm_unweighted_c1,527,two_topics,billing,shipping,0.40258928580290165,hi i was charegd twice since the delivery is a week late kind regadrs
+E7_svm_unweighted_c1,529,mislabeled,technical,billing,1.4137687345177068,hello team i was charged twice kind regards
+E7_svm_unweighted_c1,535,two_topics,billing,technical,0.508110047952277,hey there the payment went through but shows unpaid and now search returns no results kind regards
+E7_svm_unweighted_c1,536,single_topic,shipping,technical,0.5316732004357732,hey there the order sitll says processing this is frustrating
+E7_svm_unweighted_c1,540,two_topics,technical,account,0.4042263067324342,urgent notifications are not arriving and also i did not receive the verification code asap please
+E7_svm_unweighted_c1,552,two_topics,technical,billing,0.19776394863879232,hello team i was charged twice and also the page keeps loading forever thanks
+E7_svm_unweighted_c1,571,two_topics,shipping,technical,0.06202247297036628,my package has not arrived and also search returns no results kind regards
+E7_svm_unweighted_c1,582,mislabeled,billing,technical,1.592673171249324,hello team the site times out on lgoin kind regadrs
+E7_svm_unweighted_c1,585,vague,billing,account,0.4446644996114449,urgent can someone look at my order kind reagrds
+E7_svm_unweighted_c1,586,two_topics,shipping,account,0.4735986643220402,urgent i want to delete my acocunt even though earlier the tracking number does not update
+E7_svm_unweighted_c1,587,mislabeled,billing,technical,1.9892818652392226,hi the site times out on login thanks
+E7_svm_unweighted_c1,590,two_topics,shipping,technical,0.319527923537947,hi my account is locked and now the tracking number does not update thanks
+E7_svm_unweighted_c1,595,vague,shipping,billing,0.5077789755806289,hi nothing has changed since yesterday kind regards
+E7_svm_unweighted_c1,598,vague,billing,shipping,0.7653534636179247,good morning it is still not working this is frustrating
+E7_svm_unweighted_c1,600,mislabeled,shipping,billing,1.447993838538234,urgent i want a refnud for last month kind regards
+E7_svm_unweighted_c1,604,two_topics,shipping,account,0.714262224480947,urgent someone else logged into my account and also i was snet the wrong size tihs is frustrating
+E7_svm_unweighted_c1,607,mislabeled,technical,billing,0.9738178085467704,good morning i was charged twice thanks
+E7_svm_unweighted_c1,611,single_topic,shipping,billing,0.445720891864672,hi my packgae has not arrived knid regards
+E7_svm_unweighted_c1,625,vague,technical,billing,0.5725973812565626,i need help with my last request please help
+E7_svm_unweighted_c1,638,two_topics,shipping,billing,0.9500298402756758,hey there my invoice amount is wrong even though earlier the order still syas processing this is frustrating
+E7_svm_unweighted_c1,639,two_topics,billing,technical,0.19670382507553766,hi the app crashes when i open it but first my invoice amount is wrong kind regards
+E7_svm_unweighted_c1,641,single_topic,account,shipping,0.01231517022980011,hello team please add a teammate to our workspace please help
+E7_svm_unweighted_c1,651,mislabeled,technical,billing,0.9537802045816308,hello team the payment wnet through but shows unpaid kind regards
+E7_svm_unweighted_c1,655,two_topics,account,shipping,0.5856870741753815,hello team the delivery is a week late but first my account is locked please help
+E7_svm_unweighted_c1,656,single_topic,account,billing,0.7326709566586336,hey there my account is lokced this is frustrating
+E7_svm_unweighted_c1,659,vague,technical,billing,0.6642671970829215,hi nothing has chanegd since yesterday please help
+E7_svm_unweighted_c1,664,two_topics,technical,shipping,0.01272308428060337,hello team the app crashes when i open it but first i need to change the delivery address please help
+E7_svm_unweighted_c1,679,two_topics,technical,account,0.09860229643490642,hi search returns no results and now someone else logged into my account please help
+E7_svm_unweighted_c1,683,mislabeled,billing,technical,1.4091115541621955,urgent search returns no results please help
+E7_svm_unweighted_c1,694,two_topics,technical,billing,0.292808644963492,hey there notifications are not arriving but first i cannot find the receipt in my emial please hlep
+E7_svm_unweighted_c1,710,two_topics,billing,shipping,0.03485058608584868,urgent my order arrived damaged since i was charegd twice please help
+E7_svm_unweighted_c1,725,two_topics,account,technical,0.3998650589359442,hey there someone else logged into my account and now the site times out on login plesae help
+E7_svm_unweighted_c1,727,two_topics,shipping,billing,0.19743437009812903,hey there i need to change the delivery address since my subscription renewed without notice please hlep
+E7_svm_unweighted_c1,744,two_topics,account,billing,0.17420211905555627,someone else logged into my account and also i want a refund for last month kind regards
+E7_svm_unweighted_c1,750,vague,technical,account,0.11159471125037224,hi can someone look at my order please hlep
+E7_svm_unweighted_c1,756,two_topics,technical,billing,0.19957045352890812,my invoice amount is wrong since notifications are not arriving please help
+E7_svm_unweighted_c1,760,two_topics,shipping,billing,0.2368590580171617,urgent my subscription renewed without notice even thoguh earlier my order arrived damaged kind regards
+E7_svm_unweighted_c1,763,two_topics,shipping,technical,0.7783264452556623,i was sent the wrong size and now the stie tmies out on login this is frustrating
+E7_svm_unweighted_c1,765,vague,technical,billing,0.6164183763650681,good morning nothing has changed since yesterday thanks
+E7_svm_unweighted_c1,776,two_topics,shipping,technical,1.642295090856282,urgent notifications are not arriving since my order arrived damaged asap please
+E7_svm_unweighted_c1,780,two_topics,account,billing,0.11320021331486682,hi i want to delete my account and also the discount code was not applied to my order please hlep
+E7_svm_unweighted_c1,789,mislabeled,account,billing,1.938282360158901,urgent i cannot find the receipt in my email thanks
+E7_svm_unweighted_c1,790,vague,technical,billing,0.6051861735630901,urgent this keeps happening please help
+E7_svm_unweighted_c1,806,two_topics,account,billing,0.5224671865553645,hey there please add a teammate to our workspace since there is an unknown charge on my statement thakns
+E7_svm_unweighted_c1,807,two_topics,account,billing,0.08534206448508402,hey there please add a teammate to our workspace and now my invoice amount is wrong this is frustrating
+E7_svm_unweighted_c1,818,two_topics,account,technical,0.5822168314500769,hello team someone else logged into my account and now the page keeps loading forever please help
+E7_svm_unweighted_c1,820,mislabeled,technical,billing,1.3445868933277003,hello team i cannot find the receipt in my eamil kind regards
+E7_svm_unweighted_c1,823,mislabeled,account,technical,1.74094882396373,hello team search returns no results
+E7_svm_unweighted_c1,832,two_topics,technical,billing,0.30844178511149767,please update the card on file since the app crashes when i open it thanks
+E7_svm_unweighted_c1,837,vague,technical,billing,0.38268376141995664,urgent please check my account and get back to me thanks
+E7_svm_unweighted_c1,839,mislabeled,account,technical,2.0217104528813534,hey there the export button does ntohing this is frustrating
+E7_svm_unweighted_c1,840,vague,technical,billing,0.4451158582448289,hey there this keeps happening this is frustrating
+E7_svm_unweighted_c1,855,vague,shipping,billing,0.813570341778422,hi this keeps happening this is frutsrating
+E7_svm_unweighted_c1,858,vague,shipping,technical,0.42741996927345627,hi tihs keeps hpapening asap please
+E7_svm_unweighted_c1,861,mislabeled,account,technical,0.47647041466202056,urgent the app crashes wehn i open it and now i was charged twice thanks
+E7_svm_unweighted_c1,862,vague,technical,billing,0.2820547190214927,hello team please check my account and get back to me knid regards
+E7_svm_unweighted_c1,867,two_topics,technical,billing,1.4541424478687262,good morning notifications are not arirving even though earlier there is an unknown charge on my statement please help
+E7_svm_unweighted_c1,870,two_topics,billing,account,0.45470999781616034,my login details are not accepted even thuogh earlier the payment went through but shows unpaid kind regards
+E7_svm_unweighted_c1,871,vague,technical,billing,0.0987365238813265,urgent it is still not working please help
+E7_svm_unweighted_c1,876,two_topics,account,billing,0.18239839427135005,hey there the payment went through but shows unpaid and also please change the email on my profile kind regards
+E7_svm_unweighted_c1,885,vague,account,technical,0.39428940837713167,hello team i need help with my last request please help
+E7_svm_unweighted_c1,897,two_topics,account,technical,0.7159464593318603,urgent the app crahses when i open it but first my acconut is locked kind regards
+E7_svm_unweighted_c1,899,two_topics,billing,shipping,0.0808579670854627,hey there i want a refund for last month since i need to change the delivery address this is frustrating
+E7_svm_unweighted_c1,903,vague,technical,billing,0.27900763031102915,it is still not working this is frustrating
+E7_svm_unweighted_c1,907,vague,billing,technical,0.5986590652647871,hlelo team i need help with my last request please help
+E7_svm_unweighted_c1,909,two_topics,shipping,technical,0.6917058844504878,hi my order arrived damaged but first search returns no results thakns
+E7_svm_unweighted_c1,915,vague,technical,billing,0.04462956678146918,hello team please check my account and get back to me please help
+E7_svm_unweighted_c1,921,mislabeled,billing,technical,0.07493304006212786,good morning the page keeps loading forever even though earlier the discount code was not applied to my order please help
+E7_svm_unweighted_c1,924,two_topics,shipping,account,0.8435063724315075,hi i need to change the delivery address but first i forgot my password thanks
+E7_svm_unweighted_c1,940,two_topics,shipping,account,0.8711822454260247,the delivery is a week late and now i forgot my password please help
+E7_svm_unweighted_c1,962,two_topics,account,shipping,0.0969896453328335,hello team my package has not arrived and now i want to delete my account
+E7_svm_unweighted_c1,966,mislabeled,shipping,account,1.7622943364892074,hey there please add a teammate to our workspace asap please
+E7_svm_unweighted_c1,967,mislabeled,account,technical,0.40526647496421087,urgent i forgot my password but first sync stopped working after the update please help
+E7_svm_unweighted_c1,970,two_topics,technical,account,0.48980396077163285,urgent please add a teammate to our wokrspace and also the export button does nothing thanks
+E7_svm_unweighted_c1,973,two_topics,account,technical,0.754116518961345,urgent search returns no results even though earlier i fogrot my password thanks
+E7_svm_unweighted_c1,979,vague,technical,billing,0.6829012141346457,this keeps happening this is frustrating
+E7_svm_unweighted_c1,992,vague,technical,billing,0.3850258130789276,hello team it is still not working this is frusrtating
+E7_svm_unweighted_c1,1014,mislabeled,technical,billing,1.2724285718429669,hey tehre my subscription renewed without notice this is frustrating
+E7_svm_unweighted_c1,1016,vague,account,shipping,0.18317628628375707,urgent it is still not worknig asap please
+E7_svm_unweighted_c1,1017,vague,technical,billing,0.9616705528468514,good morning nothing has changed since yesterday thakns
+E7_svm_unweighted_c1,1018,two_topics,technical,billing,0.0814051755095122,hey there i cannot find the receipt in my email and now notifications are not arriving asap please
+E7_svm_unweighted_c1,1020,mislabeled,account,shipping,0.3897340108850334,good morning i was sent the wrong size asap please
+E7_svm_unweighted_c1,1032,two_topics,billing,account,0.4229536320144727,hello team please add a teammate to our workspace and now my subscription renewed without notice asap please
+E7_svm_unweighted_c1,1036,vague,shipping,account,0.28505673650077445,hey there please check my account and get back to me please help
+E7_svm_unweighted_c1,1048,two_topics,technical,billing,0.35541485197447686,hello team there is an unknown charge on my statement even though earlier the site times out on login asap please
+E7_svm_unweighted_c1,1049,two_topics,technical,billing,0.8599121736764086,there is an unknown charge on my statement and also the page keeps loading forever asap please
+E7_svm_unweighted_c1,1052,two_topics,shipping,billing,0.47460743715402487,urgent i want a refund for last month but first i need to change the delivery address thanks
+E7_svm_unweighted_c1,1054,two_topics,account,technical,0.8087015662446689,hello team notifications are not arriving since please add a teammate to our worksapce please help
+E7_svm_unweighted_c1,1055,two_topics,technical,billing,0.3685419452801727,my subscription renewed without notice and also sync stopped working after the update thanks
+E7_svm_unweighted_c1,1057,two_topics,account,technical,1.153595196576119,sync stopped working after the update but first my loign details are not accepted thanks
+E7_svm_unweighted_c1,1061,vague,billing,technical,0.07874218053510307,hey there can someone look at my order thanks
+E7_svm_unweighted_c1,1083,two_topics,technical,account,0.02950022718667339,good morning i did not receive the verification code eevn though earlier the app crashes when i open it please help
+E7_svm_unweighted_c1,1094,two_topics,technical,billing,0.6760404303665501,urgent search returns no results and now please update the card on file tihs is furstrating
+E7_svm_unweighted_c1,1095,two_topics,account,technical,0.5446757409864327,good morning the site times out on login and now please change the email on my profile
+E7_svm_unweighted_c1,1101,two_topics,billing,technical,0.7883733428832098,urgent the site times out on login and also i was charged twice kind regards
+E7_svm_unweighted_c1,1108,two_topics,billing,technical,0.07486098285886092,good morning the page keeps loading forever even though earlier the payment went through but shows unpaid this is frustrating
+E7_svm_unweighted_c1,1134,two_topics,billing,technical,0.8000678365706391,hello team the payment page shows a server error and now i want a refund for lsat month asap please
+E7_svm_unweighted_c1,1137,mislabeled,billing,shipping,1.6154496031720076,hey there the delivery is a week late this is frustrating
+E7_svm_unweighted_c1,1139,two_topics,billing,technical,0.08707921304224389,i get an error on the checkout page since i was charged twice please help
+E7_svm_unweighted_c1,1144,two_topics,account,billing,0.1305944336831115,hey there i want a refund for last month since i want to delete my account please help
+E7_svm_unweighted_c1,1150,two_topics,technical,billing,0.35375979075578046,good morning the export button deos nothing and also my subscription renewed without notice please help
+E7_svm_unweighted_c1,1154,mislabeled,shipping,technical,1.8240376989980494,hi search returns no results asap please
+E7_svm_unweighted_c1,1162,mislabeled,technical,billing,2.051418176477682,good morning the discount code was not applied to my order kind regrads
+E7_svm_unweighted_c1,1169,two_topics,technical,billing,0.2253974961857089,urgent my subscription renewed without notice since sync stopped working atfer the update kind regards
+E7_svm_unweighted_c1,1174,two_topics,shipping,technical,0.8806917202943296,the payment page shows a server error even though earlier i was sent the wrong size thanks
+E7_svm_unweighted_c1,1175,vague,technical,account,0.14987998675376651,good morning can someone look at my order asap please
+E7_svm_unweighted_c1,1184,vague,technical,account,0.355303732584662,hello team can someone look at my order asap please
+E7_svm_unweighted_c1,1187,two_topics,technical,account,0.4515952201471824,i did not receive the verification code and also search returns no results kind regards
+E7_svm_unweighted_c1,1194,two_topics,billing,technical,0.38676290062878,hello team the payment page shows a server error and now please update the card on file please help
+E7_svm_unweighted_c1,1195,two_topics,billing,account,0.26103973660862473,good morning i was charged twice and now i did not receive the verification code this is frustrating
+E7_svm_unweighted_c1,1198,vague,account,billing,0.563228778951509,hi it is still not working this is frutsrating
+E7_svm_unweighted_c1,1202,two_topics,account,billing,0.1572422503245467,urgent please change the email on my profile and also i was charged twice thanks
+E7_svm_unweighted_c1,1211,two_topics,billing,technical,0.1169665739077306,hey there i want a refund for last month since the app crashes when i open it this is frustrating
+E7_svm_unweighted_c1,1212,two_topics,account,billing,0.36289542152697757,hi there is an unknown charge on my statement since please change the email on my profile
+E7_svm_unweighted_c1,1217,mislabeled,account,billing,1.1637260393268825,the discount code was not applied to my order this is frusrtating
+E7_svm_unweighted_c1,1219,vague,technical,billing,0.7876198682213515,hello team this keeps happening kind regadrs
+E7_svm_unweighted_c1,1223,two_topics,shipping,billing,0.4795004966053338,urgent the courier left it at the wrong address and now i want a refund for last month kind regards
+E7_svm_unweighted_c1,1233,mislabeled,account,technical,0.5797518039081039,good morning please check my acocunt and get bcak to me thanks
+E7_svm_unweighted_c1,1237,two_topics,billing,shipping,0.05014716539678643,good morning i was charged twice even though earlier i was sent the wrong size this is frustrating
+E7_svm_unweighted_c1,1239,vague,account,billing,0.002898579091256792,hey there i need hlep with my last request thanks
+E7_svm_unweighted_c1,1244,two_topics,account,billing,0.7639566015665225,urgent my invoice amount is wrong but first please add a teammate to our wrokspace thanks
+E7_svm_unweighted_c1,1250,two_topics,account,billing,0.16705835218734255,hey there please change the email on my profile and now there is an unknown cahrge on my statement this is frustrating
+E7_svm_unweighted_c1,1263,two_topics,shipping,technical,0.2667715997426831,hey there search rteurns no results even though earlier the delivery is a week late kind regards
+E7_svm_unweighted_c1,1265,vague,billing,technical,0.31850229371794625,hey there plaese check my account and get back to me thanks
+E7_svm_unweighted_c1,1279,two_topics,account,technical,0.31037811551765315,the export button does nothing but first please add a teammate to our workspace thanks
+E7_svm_unweighted_c1,1294,vague,billing,account,0.021265000830789443,hello team nothing has changed sicne yesterday thanks
+E7_svm_unweighted_c1,1303,two_topics,account,technical,0.8626455367940007,good morning the app crashes when i open it but first please change the email on my profile
+E7_svm_unweighted_c1,1304,vague,billing,technical,0.1814387648806037,hi please check my account and get back to me
+E7_svm_unweighted_c1,1305,vague,billing,technical,0.37566814489804584,hey tehre nothing has changed snice yesterday
+E7_svm_unweighted_c1,1309,two_topics,technical,billing,0.44383934636681666,there is an unknown charge on my statement but first search returns no results thanks
+E7_svm_unweighted_c1,1314,two_topics,technical,billing,0.5721424916353235,hi search returns no results even though earlier i cannot find the receipt in my email this is frustrating
+E7_svm_unweighted_c1,1320,two_topics,technical,billing,0.1974322554858576,good morning the site times out on login and also the disconut code was not applied to my order please help
+E7_svm_unweighted_c1,1323,vague,technical,billing,0.47026268146516814,this keeps happening thanks
+E7_svm_unweighted_c1,1331,two_topics,billing,technical,0.45208937277978584,urgent the site times out on login even though earlier my subscription renewed wtihout notice thanks
+E7_svm_unweighted_c1,1334,two_topics,billing,account,0.07636366461357405,hi my account is locked and also i was charged twice thanks
+E7_svm_unweighted_c1,1338,vague,account,billing,0.5351681908734144,urgent i need help with my last rqeuest this is frustrating
+E7_svm_unweighted_c1,1364,mislabeled,account,billing,0.43237092024873347,urgent it is stlil not working kind regards
+E7_svm_unweighted_c1,1369,mislabeled,billing,technical,1.4602828100487166,good morning i get an error on the checkout page this is frustrating
+E7_svm_unweighted_c1,1380,two_topics,technical,billing,0.18118267647304975,hi i get an error on the checkout page since the payment went through but shows unpaid
+E7_svm_unweighted_c1,1391,two_topics,shipping,billing,1.110636661387204,urgent the payment went through but shows unpaid sicne my package has not arirved asap please
+E7_svm_unweighted_c1,1394,two_topics,technical,shipping,0.5917345181355322,urgent saerch returns no results but first an item was missing from the box please help
+E7_svm_unweighted_c1,1395,two_topics,technical,billing,0.18921694626328575,good morning search returns no results even though earlier my subscription renewed without notcie asap please
+E7_svm_unweighted_c1,1397,mislabeled,shipping,technical,1.0017063374991406,hi search returns no results please help
+E7_svm_unweighted_c1,1404,vague,account,billing,0.1710998213869877,hi nothing has changed since yesterday thanks
+E7_svm_unweighted_c1,1407,vague,shipping,account,0.33758033610960175,hello team can someone look at my order please help
+E7_svm_unweighted_c1,1411,vague,billing,technical,0.053652475392390375,this keeps happennig
+E7_svm_unweighted_c1,1417,two_topics,billing,technical,0.5330240524917729,good morning the page keeps loading forever and now the payment went throguh but shows unpaid thakns
+E7_svm_unweighted_c1,1421,two_topics,shipping,account,1.2663297507218694,hi my package has not arrived and also i want to delete my account kind regards
+E7_svm_unweighted_c1,1429,two_topics,shipping,account,0.41110754904426605,hey there i forgot my password since the coruier left it at the wrong address thanks
+E7_svm_unweighted_c1,1430,two_topics,billing,technical,0.2689114543603568,hey there i get an error on the checkout page since i cannot find the receipt in my email kind regards
+E7_svm_unweighted_c1,1431,two_topics,account,shipping,0.476381551405264,good morning plaese change the email on my profile and now the order still says processing please help
+E7_svm_unweighted_c1,1435,two_topics,shipping,billing,0.4707128112126404,hi the discount code was not applied to my order and also i need to change the delivery address
+E7_svm_unweighted_c1,1438,two_topics,technical,billing,0.2754437760140651,the export button does nothing even though earlier my invoice amount is wrong thanks
+E7_svm_unweighted_c1,1451,vague,billing,technical,0.045165166931387696,good morning can someone look at my order pelase help
+E7_svm_unweighted_c1,1456,mislabeled,shipping,technical,2.004926591699081,urgent i get an error on the checkout page
+E7_svm_unweighted_c1,1457,mislabeled,account,technical,2.0392740810534855,hi the app crashes when i open it this is frustrating
+E7_svm_unweighted_c1,1471,two_topics,shipping,billing,0.9043198904153312,hello team an item was missing from the box even though earlier i cannot find the receipt in my email this is frustrating
+E7_svm_unweighted_c1,1480,two_topics,billing,account,0.014089735094912043,good morning my account is locked since i want a refund for lsat month
+E7_svm_unweighted_c1,1500,two_topics,billing,technical,0.6916459838258527,hlelo team my invoice amount is wrong even though earlier the app crashes when i open it this is frustrating
+E7_svm_unweighted_c1,1502,vague,technical,billing,0.7205046313129062,good morning this keeps happening pelase help
+E7_svm_unweighted_c1,1513,vague,account,technical,0.10728505641690309,hi can someone look at my order thanks
+E7_svm_unweighted_c1,1515,two_topics,shipping,account,0.31928459278358673,hey there the tracking number does not update but first please add a teammate to our workspace please help
+E7_svm_unweighted_c1,1522,two_topics,technical,billing,0.03548315950609812,good morning the page kepes loading forever since the discount code was not applied to my order please hlep
+E7_svm_unweighted_c1,1526,two_topics,billing,technical,0.11205613732864919,hello team i want a refund for last month and now the app crashes when i open it kind regards
+E7_svm_unweighted_c1,1528,vague,technical,billing,0.7934874293100302,hey there it is still not working thanks
+E7_svm_unweighted_c1,1547,vague,technical,shipping,0.08707365660694455,hey there it is still not working please help
+E7_svm_unweighted_c1,1558,vague,account,billing,0.5546029469091281,good morning it is still not working
+E7_svm_unweighted_c1,1559,two_topics,account,technical,0.2671175944559013,uregnt the app crashes when i open it and also please add a teammate to our workspace asap please
+E7_svm_unweighted_c1,1561,vague,account,technical,0.9618122520617958,this kepes happening kind regrads
+E7_svm_unweighted_c1,1603,vague,billing,account,0.2806435627290131,hey there can someone look at my order please help
+E7_svm_unweighted_c1,1607,two_topics,billing,technical,0.00851889104195483,hey there the discount code was not applied to my order but first search returns no results asap please
+E7_svm_unweighted_c1,1630,two_topics,billing,account,0.1370150253092456,good morning please change the email on my profile since i want a refund for last month thanks
+E7_svm_unweighted_c1,1631,vague,technical,billing,0.6086635324530263,good morning it is still not working thanks
+E7_svm_unweighted_c1,1633,two_topics,billing,technical,0.42430451771630384,urgent i get an error on the checkout page and now the payment went through but shows unpaid kind regards
+E7_svm_unweighted_c1,1643,vague,account,billing,0.908395640635001,hello team nothing has changed since yesterday please help
+E7_svm_unweighted_c1,1649,mislabeled,shipping,billing,0.30886470629460927,please change the email on my profile and also i cannot find the receipt in my email please help
+E7_svm_unweighted_c1,1653,vague,account,technical,0.31170125602864873,urgent please check my account and get back to me this is frustrating
+E7_svm_unweighted_c1,1660,two_topics,technical,shipping,0.3085666164950333,hi my package has not arrived since search returns no results asap please
+E7_svm_unweighted_c1,1669,two_topics,account,billing,0.05041445405157091,hello team i want to delete my account even though earlier the payment went through but shows unpaid kind regrads
+E7_svm_unweighted_c1,1670,two_topics,account,shipping,0.08715720620065426,hi i was sent the wrong szie and now please change the email on my proifle please help
+E7_svm_unweighted_c1,1675,vague,billing,technical,0.16360521845687187,please check my account and get back to me this is frustrating
+E7_svm_unweighted_c1,1700,two_topics,account,technical,0.442063768940703,hello team my login details are not accepted even though earleir i get an error on the checkout page kind regards
+E7_svm_unweighted_c1,1710,two_topics,account,technical,1.0259086167962739,hello team i did not receive the verification cdoe and now notifications are not arriving thanks
+E7_svm_unweighted_c1,1712,single_topic,shipping,account,0.0032999829520520274,hello team the odrer still says processing please help
+E7_svm_unweighted_c1,1719,vague,technical,billing,0.43514333241442593,hi please cehck my account and get back to me please help
+E7_svm_unweighted_c1,1725,two_topics,billing,technical,0.6735036282423139,search returns no results and now my subscription renewed without notice kind regards
+E7_svm_unweighted_c1,1740,vague,account,technical,0.278185707786371,good morning this keeps happening tihs is frustrating
+E7_svm_unweighted_c1,1746,vague,technical,billing,0.11561666794686065,hello team i need help with my last request
+E7_svm_unweighted_c1,1752,two_topics,technical,billing,0.7860936118416689,urgent notifications are not arriving even though earleir please update the card on file thanks
+E7_svm_unweighted_c1,1777,two_topics,shipping,account,0.7721239236721436,good morning i did not receive the verification code but first the order still says processing
+E7_svm_unweighted_c1,1786,two_topics,account,shipping,0.5383546196645655,good morning pelase change the email on my profile and also the courier left it at the wrong address asap please
+E7_svm_unweighted_c1,1794,two_topics,technical,billing,0.32909482692738967,good morning the payment went through but shows unpaid even thuogh earlier the export button does nothnig this is frustrating
+E7_svm_unweighted_c1,1797,two_topics,shipping,technical,0.9154868379548379,hello team the export button does nothing since the courier left it at the wrong address asap please
+E7_svm_unweighted_c1,1799,vague,billing,account,0.0321512487309511,good morning i need help with my last request please help
+E7_svm_unweighted_c1,1800,vague,technical,billing,0.06329178776970237,hello taem plaese check my account and get back to me thanks
+E7_svm_unweighted_c1,1811,vague,technical,billing,0.5163796594026313,it is still not working tihs is frustrating
+E7_svm_unweighted_c1,1818,two_topics,account,technical,0.2638809605990595,hey there i forgot my password and also notifications are not arriving
+E7_svm_unweighted_c1,1825,vague,technical,billing,0.5873747383342434,nothing has changed since yesterday
+E7_svm_unweighted_c1,1833,two_topics,technical,billing,0.3663510706498702,hey there the page keeps loading forever even though earlier my subscription renweed without notice kind regards
+E7_svm_unweighted_c1,1835,vague,billing,technical,0.4855266512149938,hello taem please check my account and get back to me kind regards
+E7_svm_unweighted_c1,1845,vague,account,technical,0.04613792707002312,hey there it is still not working this is frustratnig
+E7_svm_unweighted_c1,1854,mislabeled,technical,billing,0.4701946568613492,hello team my account is locked but first the payment went through but shows unpaid this is frustrating
+E7_svm_unweighted_c1,1858,mislabeled,billing,shipping,1.5040706994374187,hello team the delivery is a week late
+E7_svm_unweighted_c1,1859,two_topics,shipping,technical,1.3563602704231268,sync stopped working after the update since my package has not arrived asap please
+E7_svm_unweighted_c1,1898,two_topics,technical,account,0.20295344299240958,hey there please change the email on my profile and also search returns no results
+E7_svm_unweighted_c1,1908,two_topics,account,billing,0.0533110071379328,my login details are not accepted since my invoice amount is wrong
+E7_svm_unweighted_c1,1914,vague,billing,technical,0.577844720779187,hey tehre nothing has changed since yetserday asap please
+E7_svm_unweighted_c1,1917,vague,technical,billing,0.46681756519761675,hi please check my account and get back to me this is frustrating
+E7_svm_unweighted_c1,1924,mislabeled,shipping,technical,1.8216833057193187,hello team the app crashes when i open it plaese help
+E7_svm_unweighted_c1,1930,mislabeled,technical,billing,0.053631861126044705,hi my order arrived damaged since there is an unknown chrage on my statement this is frustrating
+E7_svm_unweighted_c1,1941,two_topics,technical,billing,0.31750150494009927,hi the export button does nothing and also my invoice amount is wrong please help
+E7_svm_unweighted_c1,1953,two_topics,technical,billing,0.46493233375021337,hello team search returns no results and now i want a refund for last month
+E7_svm_unweighted_c1,1973,vague,account,technical,0.5001438924697879,good morning please check my account and get back to me this is frustrating
+E7_svm_unweighted_c1,2004,two_topics,shipping,technical,1.129609451779218,good morning my order arrived damaged even though earlier notifications are not arriving thanks
+E7_svm_unweighted_c1,2007,two_topics,technical,billing,0.5221629973014092,hlelo team my subscription renewed without notice even though earlier the payment page shows a server error this is frustrating
+E7_svm_unweighted_c1,2011,mislabeled,account,billing,1.4922238787377415,please update the card on file and now an item was missing from the box asap plesae
+E7_svm_unweighted_c1,2013,mislabeled,technical,billing,1.9282640204119854,hey there the payment went through but shows unpaid
+E7_svm_unweighted_c1,2017,mislabeled,shipping,technical,0.9525759630691208,good morning i want to delete my account since sync stopped working after the update asap please
+E7_svm_unweighted_c1,2021,two_topics,billing,account,0.2823931403743126,hey there i want to delete my account and now my subscription renewed without notice thanks
+E7_svm_unweighted_c1,2028,single_topic,shipping,billing,0.1725134520425206,hi the courier lfet it at the wrnog addrses pelase help
+E7_svm_unweighted_c1,2056,vague,billing,technical,0.4209127048107719,hello taem this keeps happening
+E7_svm_unweighted_c1,2057,two_topics,billing,technical,0.2739022838464652,hey there i cannot find the receipt in my email since the payment page shows a server error thanks
+E7_svm_unweighted_c1,2059,mislabeled,technical,account,0.029048446802747763,hi nothing has changed sicne yesterday please help
+E7_svm_unweighted_c1,2063,vague,billing,technical,0.15331067385699076,hi please check my account and get back to me kind regards
+E7_svm_unweighted_c1,2077,two_topics,billing,shipping,0.39356735557204037,urgent the tracking number does not update and now my subscription renewed without notice
+E7_svm_unweighted_c1,2092,two_topics,shipping,account,1.0483751319532786,hello team i want to delete my account and now the delivery is a week late kind regards
+E7_svm_unweighted_c1,2093,vague,billing,technical,0.6969427475371173,hey tehre can someone look at my order asap please
+E7_svm_unweighted_c1,2096,two_topics,shipping,account,1.1613220288270043,good morning the delivery is a week ltae even though earlier i want to delete my account thanks
+E7_svm_unweighted_c1,2100,vague,technical,billing,0.880168282795862,nothing has changed since yetserday thanks
+E7_svm_unweighted_c1,2118,two_topics,shipping,technical,0.7735933374028687,good morning the tracking number does not update and also the stie times out on login please help
+E7_svm_unweighted_c1,2122,vague,billing,technical,0.0002774619663196143,can someone look at my order please help
+E7_svm_unweighted_c1,2132,two_topics,billing,technical,0.8450833493864783,the payment wnet through but shows unpaid but first search returns no results this is frustrating
+E7_svm_unweighted_c1,2143,vague,billing,technical,0.7031216645013538,good morning this keeps happening thanks
+E7_svm_unweighted_c1,2152,two_topics,account,technical,0.36414053685005665,urgent my login details are not accepted even though earlier the export button does nothing thanks
+E7_svm_unweighted_c1,2165,two_topics,shipping,account,0.1720249495577011,hello team the courier left it at the wrong address since someone else logged into my account
+E7_svm_unweighted_c1,2167,two_topics,technical,account,0.20161570601494727,good morning sync stopped working after the update since please add a teammate to our workspace this is frustrating
+E7_svm_unweighted_c1,2184,two_topics,account,shipping,0.05918128831802161,urgent please add a teammate to our workspace since the courier left it at the wrong address kind regards
+E7_svm_unweighted_c1,2185,two_topics,shipping,account,0.43421655021921973,hey there my package has not arrived even though earlier i want to delete my account please help
+E7_svm_unweighted_c1,2186,two_topics,shipping,billing,0.40175947583871985,urgent the courier left it at the wrong address and now there is an unknown charge on my statement kind regards
+E7_svm_unweighted_c1,2193,vague,account,technical,1.5503678920933994,hello team this keeps happening this is frustrating
+E7_svm_unweighted_c1,2208,vague,billing,technical,0.45230441576601044,hi this keeps happening
+E7_svm_unweighted_c1,2240,two_topics,technical,account,0.11374691043703278,hi i forgot my password and now the epxort button does nothing this is frustrating
+E7_svm_unweighted_c1,2243,mislabeled,shipping,billing,1.3106428053153745,hi my subscription renewed without noitce this is frustrating
+E7_svm_unweighted_c1,2261,two_topics,billing,technical,1.1262259313993006,good morning i was charged tiwce since the site times out on login asap please
+E7_svm_unweighted_c1,2262,two_topics,account,shipping,0.24090344798736313,hi please change the email on my profile even though earlier an item was missing from the box please help
+E7_svm_unweighted_c1,2263,two_topics,technical,billing,0.0010179294558432805,hi the page keeps loading forever and also i want a refnud for last month
+E7_svm_unweighted_c1,2265,two_topics,account,technical,0.850340109732714,notifications are not arriving and also i did not receive the verification code kind regards
+E7_svm_unweighted_c1,2273,vague,billing,technical,0.47968196938007607,this keeps happening
+E7_svm_unweighted_c1,2276,two_topics,technical,shipping,0.2613571075723071,good morning the tracking number does not update even though earlier the app crashes when i open it this is frustrating
+E7_svm_unweighted_c1,2279,two_topics,technical,billing,0.303146228724293,uregnt search returns no resluts even though earlier my subscription renewed without notice thanks
+E7_svm_unweighted_c1,2282,single_topic,account,technical,0.22179099781087375,good morning i forogt my passowrd aasp please
+E7_svm_unweighted_c1,2289,two_topics,technical,shipping,0.056372842415276736,hi my package has not arrived but first search returns no results this is frustrating
+E7_svm_unweighted_c1,2298,two_topics,billing,account,0.03186977950539194,good morning the discount code was not applied to my order and also i want to delete my account kind regards
+E7_svm_unweighted_c1,2307,vague,account,billing,0.7513134194302126,urgent ntohing has changed since yesterday please help
+E7_svm_unweighted_c1,2309,two_topics,billing,technical,0.8747280162771464,hey there the export button does nothing and also i was cahrged twice please help
+E7_svm_unweighted_c1,2316,vague,technical,billing,0.6573083105949612,urgent i need help with my last request this is frustrating
+E7_svm_unweighted_c1,2324,two_topics,shipping,billing,2.3224354120584545,please update the crad on file and now the delievry is a week late thanks
+E7_svm_unweighted_c1,2329,two_topics,billing,shipping,0.8084785269290532,hey tehre my subscription renewed without notice and now i need to change the delivery address knid regards
+E7_svm_unweighted_c1,2338,two_topics,shipping,technical,1.8723309617715362,the delivery is a week late since the page keeps loading forever asap please
+E7_svm_unweighted_c1,2353,vague,account,technical,0.6948708325768,i need help with my last request
+E7_svm_unweighted_c1,2365,two_topics,shipping,billing,0.9713623110928984,hello team my invoice amount is wrong since an item was missing from the box
+E7_svm_unweighted_c1,2367,vague,technical,billing,0.5355749855047989,hey there nothing has changed since yesterday kind regards
+E7_svm_unweighted_c1,2369,vague,technical,billing,0.12679095237212135,hey three can someone look at my order asap please
+E7_svm_unweighted_c1,2374,two_topics,shipping,technical,0.7089922254263821,hi my order arirved damaged and also the payment pgae shows a server error
+E7_svm_unweighted_c1,2384,vague,technical,billing,1.307741594428084,urgent nothing has changed since yesterday this is frustrating
+E7_svm_unweighted_c1,2387,two_topics,billing,shipping,0.126925134284744,good morning my subscription renewed without notice and also the trcaking number does not update this is frustrating
+E7_svm_unweighted_c1,2393,vague,billing,technical,0.285526862607144,hi i need help with my last request
+E7_svm_unweighted_c1,2394,two_topics,technical,billing,0.005457325651218564,i cannot find the receipt in my email and also the app crashes when i open it thanks
+E7_svm_unweighted_c1,2411,vague,account,technical,0.8087954112406937,hi this keeps happening thanks
+E7_svm_unweighted_c1,2412,two_topics,billing,shipping,0.03381889349273273,good mornnig i want a refnud for last month even though earlier an item was missing from the box kind regards
+E7_svm_unweighted_c1,2417,two_topics,billing,technical,0.5896563865291045,urgent i get an error on the checkout page even though earlier my inovice amount is wrong
+E7_svm_unweighted_c1,2424,two_topics,billing,shipping,0.1526047113700597,the tracking number does not update and aslo i cannot find the receipt in my email this is frustrating
+E7_svm_unweighted_c1,2426,mislabeled,billing,technical,1.7338801039691498,hello team search returns no results thanks
+E7_svm_unweighted_c1,2437,vague,account,technical,0.46547538932573124,hi i need help with my last request kind regards

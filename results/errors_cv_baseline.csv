@@ -1,0 +1,320 @@
+model,ticket_id,kind,category,pred,confidence,text
+B0_cnb,347,single_topic,shipping,technical,0.3007556677255996,the trakcing number does not update
+B0_cnb,352,two_topics,technical,shipping,0.3656342369342423,urgent my order arrived damaged since the app crsahes when i oepn it kind regards
+B0_cnb,356,vague,account,billing,0.385127333470585,urgent nothing has changed since yesterday
+B0_cnb,366,vague,technical,account,0.43473025738194204,hi can someone look at my order
+B0_cnb,367,single_topic,shipping,technical,0.3569374841379199,hey there the tracking number does not update please help
+B0_cnb,380,two_topics,account,shipping,0.459688445227592,hey there my package has not arrived since please add a teammate to our workspace thanks
+B0_cnb,387,two_topics,technical,billing,0.6033155883966382,hey there notifications are not arrivnig since there is an unknown charge on my statement this is frustrating
+B0_cnb,391,two_topics,account,shipping,0.493400238723563,hi i need to change the delivery address and also i cannot update my username kind regards
+B0_cnb,392,vague,billing,shipping,0.29520012741619994,hello team it is still not working
+B0_cnb,397,vague,billing,shipping,0.32199623320842946,urgent it is still not working
+B0_cnb,403,two_topics,technical,shipping,0.43085460035297474,hi the export btuton deos nothing but first the delivery is a week ltae
+B0_cnb,406,mislabeled,technical,shipping,0.4430497387506584,urgent the disconut code was not applied to my order since the delivery is a week late aasp please
+B0_cnb,412,two_topics,technical,shipping,0.5074905169504081,i get an error on the checkout page and also the delivery is a week late please help
+B0_cnb,431,single_topic,account,billing,0.30544202142756777,hello team my account is locked kind regards
+B0_cnb,433,mislabeled,shipping,technical,0.7438780213595839,hello team i get an error on the checkout page asap please
+B0_cnb,437,vague,technical,account,0.4305522900445508,hello taem can someone look at my order this is frustrating
+B0_cnb,439,vague,technical,account,0.4428937951882207,can someone look at my odrer
+B0_cnb,440,two_topics,technical,shipping,0.4273618051804463,i get an error on the checkout page since the delivery is a week late kind regards
+B0_cnb,441,mislabeled,account,billing,0.4030427985292028,hey there please check my account and get back to me thanks
+B0_cnb,450,single_topic,account,shipping,0.3586237795694868,hello team please add a teammate to our workspace this is frustrating
+B0_cnb,455,two_topics,billing,technical,0.4433940982536867,hello team my subscription renewed without notice since the export button does nothing
+B0_cnb,459,two_topics,billing,shipping,0.4513599297889584,urgent i need to change the delivery address and also i cannot find the reecipt in my email please help
+B0_cnb,468,mislabeled,technical,billing,0.5877778932651673,my subscription renewed without notice asap please
+B0_cnb,469,mislabeled,technical,shipping,0.47347194010176236,urgent my order arrived damaged thanks
+B0_cnb,485,vague,account,billing,0.4948118250589371,hello team nothing has changed since yesterday this is frusrtating
+B0_cnb,501,vague,billing,account,0.43753551051932343,can someone look at my order this is frustrating
+B0_cnb,511,vague,account,billing,0.30139718743734967,good morning please check my account and get back to me please help
+B0_cnb,513,vague,billing,technical,0.34506510678356644,urgent this keeps happening
+B0_cnb,519,two_topics,account,technical,0.6370448217882919,my login details are not accepted and also the app crashes when i open it kind regards
+B0_cnb,527,two_topics,billing,shipping,0.5811532349144298,hi i was charegd twice since the delivery is a week late kind regadrs
+B0_cnb,529,mislabeled,technical,billing,0.567237437774392,hello team i was charged twice kind regards
+B0_cnb,535,two_topics,billing,technical,0.46391520801411823,hey there the payment went through but shows unpaid and now search returns no results kind regards
+B0_cnb,536,single_topic,shipping,technical,0.27918647822647624,hey there the order sitll says processing this is frustrating
+B0_cnb,537,two_topics,billing,technical,0.4212074030677619,sync stopepd working after the update even though earlier my subscription renewed withuot notice please help
+B0_cnb,540,two_topics,technical,account,0.5411382969431323,urgent notifications are not arriving and also i did not receive the verification code asap please
+B0_cnb,548,two_topics,billing,account,0.4511796405980204,hi someone else logged into my account and now the discount code was not applied to my order this is frustrating
+B0_cnb,571,two_topics,shipping,technical,0.4141685415752324,my package has not arrived and also search returns no results kind regards
+B0_cnb,582,mislabeled,billing,technical,0.8702011097430499,hello team the site times out on lgoin kind regadrs
+B0_cnb,584,single_topic,shipping,technical,0.4101328246720691,urgent the tracking numebr does not update asap please
+B0_cnb,585,vague,billing,account,0.44996667660646844,urgent can someone look at my order kind reagrds
+B0_cnb,586,two_topics,shipping,account,0.36998418103513986,urgent i want to delete my acocunt even though earlier the tracking number does not update
+B0_cnb,587,mislabeled,billing,technical,0.9168480008575222,hi the site times out on login thanks
+B0_cnb,595,vague,shipping,billing,0.36939014342731585,hi nothing has changed since yesterday kind regards
+B0_cnb,598,vague,billing,shipping,0.3098563116230923,good morning it is still not working this is frustrating
+B0_cnb,600,mislabeled,shipping,billing,0.5939950126488034,urgent i want a refnud for last month kind regards
+B0_cnb,604,two_topics,shipping,account,0.6810138843161289,urgent someone else logged into my account and also i was snet the wrong size tihs is frustrating
+B0_cnb,607,mislabeled,technical,billing,0.5927879573726578,good morning i was charged twice thanks
+B0_cnb,618,single_topic,account,shipping,0.3747510853505442,good morning please add a teammate to our workspace
+B0_cnb,625,vague,technical,billing,0.36319823589018796,i need help with my last request please help
+B0_cnb,638,two_topics,shipping,billing,0.5428707737342785,hey there my invoice amount is wrong even though earlier the order still syas processing this is frustrating
+B0_cnb,639,two_topics,billing,technical,0.6036182337642316,hi the app crashes when i open it but first my invoice amount is wrong kind regards
+B0_cnb,641,single_topic,account,shipping,0.38174944998616933,hello team please add a teammate to our workspace please help
+B0_cnb,647,two_topics,account,shipping,0.37585137826409587,good morning the courier left it at the wrnog address even though earlier i forgot my password thanks
+B0_cnb,648,two_topics,technical,account,0.38626338241414027,hey there notifications are not arriving but first i cannot update my username thanks
+B0_cnb,651,mislabeled,technical,billing,0.3335021265905191,hello team the payment wnet through but shows unpaid kind regards
+B0_cnb,655,two_topics,account,shipping,0.5076667060110925,hello team the delivery is a week late but first my account is locked please help
+B0_cnb,656,single_topic,account,billing,0.413555799108737,hey there my account is lokced this is frustrating
+B0_cnb,663,single_topic,account,billing,0.2819598749935616,good morning my account is locked kind regards
+B0_cnb,679,two_topics,technical,account,0.6722327297816695,hi search returns no results and now someone else logged into my account please help
+B0_cnb,683,mislabeled,billing,technical,0.6732830135152722,urgent search returns no results please help
+B0_cnb,685,single_topic,account,shipping,0.3675311384441417,please add a teammate to our workspace asap please
+B0_cnb,707,two_topics,technical,account,0.5205293644739324,hey there someone else logged into my account even though earlier the export button does nothing kind regards
+B0_cnb,710,two_topics,billing,shipping,0.39932261746290254,urgent my order arrived damaged since i was charegd twice please help
+B0_cnb,727,two_topics,shipping,billing,0.4562973293074496,hey there i need to change the delivery address since my subscription renewed without notice please hlep
+B0_cnb,740,vague,billing,account,0.3927544980053884,urgent pelase check my account and get back to me please help
+B0_cnb,750,vague,technical,account,0.33490304471434607,hi can someone look at my order please hlep
+B0_cnb,756,two_topics,technical,billing,0.44097978817467587,my invoice amount is wrong since notifications are not arriving please help
+B0_cnb,760,two_topics,shipping,billing,0.5959500288947513,urgent my subscription renewed without notice even thoguh earlier my order arrived damaged kind regards
+B0_cnb,762,vague,technical,account,0.3071866709406086,urgent can soemone look at my order
+B0_cnb,763,two_topics,shipping,technical,0.5642044157058197,i was sent the wrong size and now the stie tmies out on login this is frustrating
+B0_cnb,765,vague,technical,billing,0.3829650105788741,good morning nothing has changed since yesterday thanks
+B0_cnb,776,two_topics,shipping,technical,0.5360942536004826,urgent notifications are not arriving since my order arrived damaged asap please
+B0_cnb,780,two_topics,account,billing,0.5919596185535858,hi i want to delete my account and also the discount code was not applied to my order please hlep
+B0_cnb,781,two_topics,technical,account,0.4323817484474646,good morning i did not receive the verification code even though earlier the page keeps loading forever kind regards
+B0_cnb,785,vague,billing,shipping,0.33736506218800116,hello team it is still not working kind regards
+B0_cnb,789,mislabeled,account,billing,0.9250387373748066,urgent i cannot find the receipt in my email thanks
+B0_cnb,790,vague,technical,billing,0.33413815236879796,urgent this keeps happening please help
+B0_cnb,806,two_topics,account,billing,0.5156453024560357,hey there please add a teammate to our workspace since there is an unknown charge on my statement thakns
+B0_cnb,820,mislabeled,technical,billing,0.8971651219721687,hello team i cannot find the receipt in my eamil kind regards
+B0_cnb,823,mislabeled,account,technical,0.7448574610828929,hello team search returns no results
+B0_cnb,837,vague,technical,account,0.3910567714862485,urgent please check my account and get back to me thanks
+B0_cnb,839,mislabeled,account,technical,0.8853635752411448,hey there the export button does ntohing this is frustrating
+B0_cnb,840,vague,technical,billing,0.35426145324749825,hey there this keeps happening this is frustrating
+B0_cnb,855,vague,shipping,billing,0.3689806378013576,hi this keeps happening this is frutsrating
+B0_cnb,858,vague,shipping,technical,0.3539248887951768,hi tihs keeps hpapening asap please
+B0_cnb,861,mislabeled,account,technical,0.5743720442753164,urgent the app crashes wehn i open it and now i was charged twice thanks
+B0_cnb,862,vague,technical,account,0.4032064330459408,hello team please check my account and get back to me knid regards
+B0_cnb,867,two_topics,technical,billing,0.7863660032719991,good morning notifications are not arirving even though earlier there is an unknown charge on my statement please help
+B0_cnb,868,two_topics,billing,shipping,0.39055795800546134,urgent my invoice amount is wrong and now the courier left it at the wrong address knid regards
+B0_cnb,870,two_topics,billing,account,0.35780817540718407,my login details are not accepted even thuogh earlier the payment went through but shows unpaid kind regards
+B0_cnb,871,vague,technical,shipping,0.38495475388567063,urgent it is still not working please help
+B0_cnb,876,two_topics,account,billing,0.4543661420108672,hey there the payment went through but shows unpaid and also please change the email on my profile kind regards
+B0_cnb,885,vague,account,billing,0.36994511400200897,hello team i need help with my last request please help
+B0_cnb,886,two_topics,billing,shipping,0.43966495904678937,good morning the discount cdoe was not applied to my order and also an item was missing from the box thanks
+B0_cnb,891,two_topics,billing,technical,0.5033336203178084,hello team the export button does nothing and also my invoice amount is wrong
+B0_cnb,893,two_topics,account,technical,0.38508913765435593,hey there seacrh returns no results eevn though earlier my login details are not accepted please help
+B0_cnb,897,two_topics,account,technical,0.6443979441176884,urgent the app crahses when i open it but first my acconut is locked kind regards
+B0_cnb,900,two_topics,billing,technical,0.3979199747993384,hi i want a refund for last month but first the payment pgae shows a server error please help
+B0_cnb,903,vague,technical,shipping,0.38960809699947985,it is still not working this is frustrating
+B0_cnb,909,two_topics,shipping,technical,0.38068980137262226,hi my order arrived damaged but first search returns no results thakns
+B0_cnb,915,vague,technical,account,0.3961790232094803,hello team please check my account and get back to me please help
+B0_cnb,922,two_topics,technical,account,0.46627406071145616,urgent someone else logged into my account but first the page keeps loading forever thanks
+B0_cnb,924,two_topics,shipping,account,0.5404768546953562,hi i need to change the delivery address but first i forgot my password thanks
+B0_cnb,928,vague,billing,shipping,0.38188499358735023,hi it is still not working
+B0_cnb,934,two_topics,technical,account,0.5156969599690578,hey there please add a teammate to our workspace even though earlier the app crashes when i open it asap please
+B0_cnb,940,two_topics,shipping,account,0.5682667815860176,the delivery is a week late and now i forgot my password please help
+B0_cnb,960,two_topics,technical,billing,0.4723301126268988,hello team the discount code was not applied to my order but first the stie times out on login
+B0_cnb,966,mislabeled,shipping,account,0.8256175684253958,hey there please add a teammate to our workspace asap please
+B0_cnb,967,mislabeled,account,technical,0.6536490855292225,urgent i forgot my password but first sync stopped working after the update please help
+B0_cnb,970,two_topics,technical,account,0.4568778959724805,urgent please add a teammate to our wokrspace and also the export button does nothing thanks
+B0_cnb,973,two_topics,account,technical,0.442123359925734,urgent search returns no results even though earlier i fogrot my password thanks
+B0_cnb,979,vague,technical,billing,0.3538061356658069,this keeps happening this is frustrating
+B0_cnb,985,two_topics,technical,billing,0.47651097759808503,hi the discount code was not applied to my oredr since the app crashes when i open it
+B0_cnb,992,vague,technical,shipping,0.3478996460734111,hello team it is still not working this is frusrtating
+B0_cnb,999,vague,technical,account,0.3741366059251883,good morning please check my account and get back to me kind regards
+B0_cnb,1014,mislabeled,technical,billing,0.726219122550179,hey tehre my subscription renewed without notice this is frustrating
+B0_cnb,1016,vague,account,shipping,0.3505761868335611,urgent it is still not worknig asap please
+B0_cnb,1017,vague,technical,billing,0.4121743692498967,good morning nothing has changed since yesterday thakns
+B0_cnb,1018,two_topics,technical,billing,0.670814679677806,hey there i cannot find the receipt in my email and now notifications are not arriving asap please
+B0_cnb,1020,mislabeled,account,shipping,0.3779618263304186,good morning i was sent the wrong size asap please
+B0_cnb,1026,vague,technical,account,0.3700203250299462,good morning please check my account and get back to me asap please
+B0_cnb,1027,two_topics,technical,shipping,0.4617271388596786,hi an item was missing from the box and now the export button does nothing thanks
+B0_cnb,1032,two_topics,billing,account,0.5915483666168073,hello team please add a teammate to our workspace and now my subscription renewed without notice asap please
+B0_cnb,1034,vague,account,billing,0.3062882555122945,hi nothing has changed sicne yesterday kind regards
+B0_cnb,1036,vague,shipping,account,0.40086812332624516,hey there please check my account and get back to me please help
+B0_cnb,1048,two_topics,technical,billing,0.5390656569253054,hello team there is an unknown charge on my statement even though earlier the site times out on login asap please
+B0_cnb,1049,two_topics,technical,billing,0.561364259405788,there is an unknown charge on my statement and also the page keeps loading forever asap please
+B0_cnb,1052,two_topics,shipping,billing,0.5169696090799601,urgent i want a refund for last month but first i need to change the delivery address thanks
+B0_cnb,1057,two_topics,account,technical,0.7023790431360651,sync stopped working after the update but first my loign details are not accepted thanks
+B0_cnb,1061,vague,billing,account,0.3341724905784848,hey there can someone look at my order thanks
+B0_cnb,1064,vague,technical,billing,0.3317841309334835,good morning nothing has chnaged since yesterday
+B0_cnb,1066,two_topics,technical,account,0.47398166149390863,hey there please add a teamamte to our workspace but first search returns no results this is frustrating
+B0_cnb,1094,two_topics,technical,billing,0.587651528174639,urgent search returns no results and now please update the card on file tihs is furstrating
+B0_cnb,1095,two_topics,account,technical,0.6037207814920469,good morning the site times out on login and now please change the email on my profile
+B0_cnb,1101,two_topics,billing,technical,0.6544448235327813,urgent the site times out on login and also i was charged twice kind regards
+B0_cnb,1108,two_topics,billing,technical,0.5107724237888993,good morning the page keeps loading forever even though earlier the payment went through but shows unpaid this is frustrating
+B0_cnb,1133,vague,technical,account,0.2921468634896128,good morning plesae check my account and get back to me asap please
+B0_cnb,1134,two_topics,billing,technical,0.5506593415370287,hello team the payment page shows a server error and now i want a refund for lsat month asap please
+B0_cnb,1137,mislabeled,billing,shipping,0.6341765876398825,hey there the delivery is a week late this is frustrating
+B0_cnb,1139,two_topics,billing,technical,0.7623964875186808,i get an error on the checkout page since i was charged twice please help
+B0_cnb,1144,two_topics,account,billing,0.46469442520246734,hey there i want a refund for last month since i want to delete my account please help
+B0_cnb,1154,mislabeled,shipping,technical,0.7370430514833722,hi search returns no results asap please
+B0_cnb,1162,mislabeled,technical,billing,0.8666821974366149,good morning the discount code was not applied to my order kind regrads
+B0_cnb,1168,two_topics,billing,account,0.40771525522974356,hello team my subscription renewed without notice and also my login details are not accepted thanks
+B0_cnb,1169,two_topics,technical,billing,0.5193199254153222,urgent my subscription renewed without notice since sync stopped working atfer the update kind regards
+B0_cnb,1174,two_topics,shipping,technical,0.6755576447593241,the payment page shows a server error even though earlier i was sent the wrong size thanks
+B0_cnb,1175,vague,technical,account,0.3221209453401424,good morning can someone look at my order asap please
+B0_cnb,1181,two_topics,shipping,billing,0.6188270371287294,hi i cannot find the receipt in my emial and also i was sent the wrong szie thakns
+B0_cnb,1184,vague,technical,account,0.3250729852759133,hello team can someone look at my order asap please
+B0_cnb,1187,two_topics,technical,account,0.5986641693888872,i did not receive the verification code and also search returns no results kind regards
+B0_cnb,1194,two_topics,billing,technical,0.43030352355858403,hello team the payment page shows a server error and now please update the card on file please help
+B0_cnb,1195,two_topics,billing,account,0.6157092528638625,good morning i was charged twice and now i did not receive the verification code this is frustrating
+B0_cnb,1198,vague,account,billing,0.3334506248295282,hi it is still not working this is frutsrating
+B0_cnb,1202,two_topics,account,billing,0.43490413121002874,urgent please change the email on my profile and also i was charged twice thanks
+B0_cnb,1211,two_topics,billing,technical,0.46949255570203086,hey there i want a refund for last month since the app crashes when i open it this is frustrating
+B0_cnb,1212,two_topics,account,billing,0.7126665271843646,hi there is an unknown charge on my statement since please change the email on my profile
+B0_cnb,1217,mislabeled,account,billing,0.8733652738084654,the discount code was not applied to my order this is frusrtating
+B0_cnb,1219,vague,technical,billing,0.30941051504169226,hello team this keeps happening kind regadrs
+B0_cnb,1223,two_topics,shipping,billing,0.5530567642197807,urgent the courier left it at the wrong address and now i want a refund for last month kind regards
+B0_cnb,1237,two_topics,billing,shipping,0.3862548906542394,good morning i was charged twice even though earlier i was sent the wrong size this is frustrating
+B0_cnb,1239,vague,account,billing,0.34780878016393313,hey there i need hlep with my last request thanks
+B0_cnb,1250,two_topics,account,billing,0.5461172845359679,hey there please change the email on my profile and now there is an unknown cahrge on my statement this is frustrating
+B0_cnb,1256,two_topics,technical,shipping,0.3728656129284559,urgent search returns no results and also my oredr arrived damaged kind regards
+B0_cnb,1265,vague,billing,account,0.35631220468508185,hey there plaese check my account and get back to me thanks
+B0_cnb,1269,two_topics,billing,account,0.5043500086091056,please add a teammate to our workspace and also my invoice amount is wrong please help
+B0_cnb,1280,vague,technical,account,0.31488799079266017,hello team please check my account and get back to me thanks
+B0_cnb,1290,two_topics,shipping,billing,0.48992799516686214,hello team the courier left it at the wrong address since there is an unknown charge on my staetment please help
+B0_cnb,1294,vague,billing,account,0.29179699718978586,hello team nothing has changed sicne yesterday thanks
+B0_cnb,1303,two_topics,account,technical,0.6806686596082405,good morning the app crashes when i open it but first please change the email on my profile
+B0_cnb,1304,vague,billing,account,0.31491733124841015,hi please check my account and get back to me
+B0_cnb,1305,vague,billing,shipping,0.27667365336449196,hey tehre nothing has changed snice yesterday
+B0_cnb,1309,two_topics,technical,billing,0.6202329772340841,there is an unknown charge on my statement but first search returns no results thanks
+B0_cnb,1314,two_topics,technical,billing,0.6640647554259623,hi search returns no results even though earlier i cannot find the receipt in my email this is frustrating
+B0_cnb,1320,two_topics,technical,billing,0.4161403884495683,good morning the site times out on login and also the disconut code was not applied to my order please help
+B0_cnb,1323,vague,technical,billing,0.31121149879861126,this keeps happening thanks
+B0_cnb,1331,two_topics,billing,technical,0.6342424667381068,urgent the site times out on login even though earlier my subscription renewed wtihout notice thanks
+B0_cnb,1338,vague,account,billing,0.40906843492599304,urgent i need help with my last rqeuest this is frustrating
+B0_cnb,1348,vague,technical,account,0.26549535122660767,hi nothing has changed since yesterday asap please
+B0_cnb,1352,vague,technical,account,0.28573841975919717,urgent please check my account and get back to me asap please
+B0_cnb,1364,mislabeled,account,billing,0.27557073288529543,urgent it is stlil not working kind regards
+B0_cnb,1369,mislabeled,billing,technical,0.9438781563228924,good morning i get an error on the checkout page this is frustrating
+B0_cnb,1373,two_topics,technical,account,0.5384657820874569,good morning notifications are not arriving even though earlier i did not receive the verification code asap please
+B0_cnb,1381,vague,technical,account,0.3478307615803304,good morning can someone look at my order
+B0_cnb,1391,two_topics,shipping,billing,0.5744172368553436,urgent the payment went through but shows unpaid sicne my package has not arirved asap please
+B0_cnb,1394,two_topics,technical,shipping,0.6289673922259503,urgent saerch returns no results but first an item was missing from the box please help
+B0_cnb,1395,two_topics,technical,billing,0.38801385231616603,good morning search returns no results even though earlier my subscription renewed without notcie asap please
+B0_cnb,1397,mislabeled,shipping,technical,0.7027878946033107,hi search returns no results please help
+B0_cnb,1407,vague,shipping,account,0.3412674848056011,hello team can someone look at my order please help
+B0_cnb,1411,vague,billing,technical,0.3791226110930949,this keeps happennig
+B0_cnb,1417,two_topics,billing,technical,0.6675143432940531,good morning the page keeps loading forever and now the payment went throguh but shows unpaid thakns
+B0_cnb,1421,two_topics,shipping,account,0.6436137318634991,hi my package has not arrived and also i want to delete my account kind regards
+B0_cnb,1429,two_topics,shipping,account,0.5070397915690693,hey there i forgot my password since the coruier left it at the wrong address thanks
+B0_cnb,1430,two_topics,billing,technical,0.5353922647096769,hey there i get an error on the checkout page since i cannot find the receipt in my email kind regards
+B0_cnb,1431,two_topics,account,shipping,0.40245726790972014,good morning plaese change the email on my profile and now the order still says processing please help
+B0_cnb,1435,two_topics,shipping,billing,0.631574721964754,hi the discount code was not applied to my order and also i need to change the delivery address
+B0_cnb,1451,vague,billing,account,0.348192992014111,good morning can someone look at my order pelase help
+B0_cnb,1456,mislabeled,shipping,technical,0.9680412524510876,urgent i get an error on the checkout page
+B0_cnb,1457,mislabeled,account,technical,0.9413896658124445,hi the app crashes when i open it this is frustrating
+B0_cnb,1471,two_topics,shipping,billing,0.6440472336647932,hello team an item was missing from the box even though earlier i cannot find the receipt in my email this is frustrating
+B0_cnb,1500,two_topics,billing,technical,0.5853157367752649,hlelo team my invoice amount is wrong even though earlier the app crashes when i open it this is frustrating
+B0_cnb,1515,two_topics,shipping,account,0.5693031291365999,hey there the tracking number does not update but first please add a teammate to our workspace please help
+B0_cnb,1522,two_topics,technical,billing,0.5939603138689871,good morning the page kepes loading forever since the discount code was not applied to my order please hlep
+B0_cnb,1528,vague,technical,billing,0.2915309140881258,hey there it is still not working thanks
+B0_cnb,1547,vague,technical,shipping,0.28913362049698077,hey there it is still not working please help
+B0_cnb,1558,vague,account,shipping,0.2945627103243301,good morning it is still not working
+B0_cnb,1561,vague,account,technical,0.2741360532373866,this kepes happening kind regrads
+B0_cnb,1603,vague,billing,account,0.31982160855550723,hey there can someone look at my order please help
+B0_cnb,1610,two_topics,billing,account,0.5150351225493203,hi please add a teammate to our workspace and also my invoice amount is wrong kind regards
+B0_cnb,1615,two_topics,technical,account,0.47347246081109645,sync stopped working after the update snice please add a teammate to our workspace kind regards
+B0_cnb,1616,two_topics,technical,shipping,0.414733017026844,good morning i need to change the delivery address since the payment page shwos a server error
+B0_cnb,1625,two_topics,billing,account,0.4303408762346257,hi i cnanot find the rceeipt in my email and now i cannot update my username please help
+B0_cnb,1631,vague,technical,billing,0.30971375771047205,good morning it is still not working thanks
+B0_cnb,1633,two_topics,billing,technical,0.5939724804705913,urgent i get an error on the checkout page and now the payment went through but shows unpaid kind regards
+B0_cnb,1637,two_topics,technical,billing,0.4853157768222012,urgent there is an unknown charge on my statement since the export button deos nothing kind regards
+B0_cnb,1643,vague,account,billing,0.37310417600494966,hello team nothing has changed since yesterday please help
+B0_cnb,1649,mislabeled,shipping,billing,0.6156450812514008,please change the email on my profile and also i cannot find the receipt in my email please help
+B0_cnb,1653,vague,account,technical,0.31799641061051864,urgent please check my account and get back to me this is frustrating
+B0_cnb,1660,two_topics,technical,shipping,0.4148967327620609,hi my package has not arrived since search returns no results asap please
+B0_cnb,1664,vague,technical,billing,0.3406304286079728,i need help with my last request asap please
+B0_cnb,1669,two_topics,account,billing,0.5166006175181449,hello team i want to delete my account even though earlier the payment went through but shows unpaid kind regrads
+B0_cnb,1670,two_topics,account,shipping,0.4487400105567071,hi i was sent the wrong szie and now please change the email on my proifle please help
+B0_cnb,1675,vague,billing,technical,0.3448293362505867,please check my account and get back to me this is frustrating
+B0_cnb,1676,two_topics,technical,shipping,0.4957246240926978,hi the site times out on login and now the courier left it at the wrong address please help
+B0_cnb,1685,two_topics,technical,shipping,0.5850468427405291,hey there the courier left it at the wrong address and now notifications are not arriving thanks
+B0_cnb,1700,two_topics,account,technical,0.6918027239337613,hello team my login details are not accepted even though earleir i get an error on the checkout page kind regards
+B0_cnb,1710,two_topics,account,technical,0.4497846998365826,hello team i did not receive the verification cdoe and now notifications are not arriving thanks
+B0_cnb,1719,vague,technical,account,0.32543174037727024,hi please cehck my account and get back to me please help
+B0_cnb,1740,vague,account,technical,0.4014513855804151,good morning this keeps happening tihs is frustrating
+B0_cnb,1746,vague,technical,billing,0.31001511809623183,hello team i need help with my last request
+B0_cnb,1752,two_topics,technical,billing,0.6995278763437087,urgent notifications are not arriving even though earleir please update the card on file thanks
+B0_cnb,1777,two_topics,shipping,account,0.5939165189711921,good morning i did not receive the verification code but first the order still says processing
+B0_cnb,1786,two_topics,account,shipping,0.7010821303005392,good morning pelase change the email on my profile and also the courier left it at the wrong address asap please
+B0_cnb,1799,vague,billing,account,0.3157863118279074,good morning i need help with my last request please help
+B0_cnb,1800,vague,technical,account,0.3241024413029494,hello taem plaese check my account and get back to me thanks
+B0_cnb,1807,vague,technical,account,0.3325944043329439,hey there i need help with my last request asap please
+B0_cnb,1811,vague,technical,shipping,0.3018062439296411,it is still not working tihs is frustrating
+B0_cnb,1825,vague,technical,billing,0.3195560223669421,nothing has changed since yesterday
+B0_cnb,1835,vague,billing,account,0.2972166258684187,hello taem please check my account and get back to me kind regards
+B0_cnb,1845,vague,account,billing,0.2859306571437564,hey there it is still not working this is frustratnig
+B0_cnb,1850,two_topics,technical,shipping,0.5200156289940966,urgent the app crashes when i open it since the courier left it at the wrong address please help
+B0_cnb,1854,mislabeled,technical,billing,0.6574549095934793,hello team my account is locked but first the payment went through but shows unpaid this is frustrating
+B0_cnb,1858,mislabeled,billing,shipping,0.6140521091022442,hello team the delivery is a week late
+B0_cnb,1859,two_topics,shipping,technical,0.6411188702093247,sync stopped working after the update since my package has not arrived asap please
+B0_cnb,1860,two_topics,shipping,account,0.5592071719336517,hi my package has not arrived and also i did not receive the verification code asap please
+B0_cnb,1871,two_topics,technical,shipping,0.38227389934917,search returns no results but first i was sent the wrong size thanks
+B0_cnb,1898,two_topics,technical,account,0.45716157100891053,hey there please change the email on my profile and also search returns no results
+B0_cnb,1922,two_topics,shipping,technical,0.6662604459486987,hello team i get an error on the checkout page and aslo the tracking number does not update this is frustrating
+B0_cnb,1924,mislabeled,shipping,technical,0.8750032818394702,hello team the app crashes when i open it plaese help
+B0_cnb,1930,mislabeled,technical,billing,0.5265158799354837,hi my order arrived damaged since there is an unknown chrage on my statement this is frustrating
+B0_cnb,1948,two_topics,technical,account,0.48351679484161597,good morning notifications are not arriving and also someone else logged itno my account kind regards
+B0_cnb,1953,two_topics,technical,billing,0.5823997999689962,hello team search returns no results and now i want a refund for last month
+B0_cnb,1973,vague,account,technical,0.3082137271513543,good morning please check my account and get back to me this is frustrating
+B0_cnb,1974,two_topics,billing,shipping,0.5328183346369635,hi i want a refund for last month even though earlier the courier left it at the wrong address this is frustrating
+B0_cnb,2004,two_topics,shipping,technical,0.5291852628045401,good morning my order arrived damaged even though earlier notifications are not arriving thanks
+B0_cnb,2011,mislabeled,account,billing,0.6515427992785652,please update the card on file and now an item was missing from the box asap plesae
+B0_cnb,2013,mislabeled,technical,billing,0.8479334002963087,hey there the payment went through but shows unpaid
+B0_cnb,2017,mislabeled,shipping,technical,0.5414469141648024,good morning i want to delete my account since sync stopped working after the update asap please
+B0_cnb,2026,vague,technical,billing,0.27390913914635595,hey there i need help with my last request
+B0_cnb,2056,vague,billing,technical,0.4418601054669269,hello taem this keeps happening
+B0_cnb,2059,mislabeled,technical,billing,0.30554041882092586,hi nothing has changed sicne yesterday please help
+B0_cnb,2063,vague,billing,technical,0.31644259510576744,hi please check my account and get back to me kind regards
+B0_cnb,2077,two_topics,billing,shipping,0.46258405519646306,urgent the tracking number does not update and now my subscription renewed without notice
+B0_cnb,2092,two_topics,shipping,account,0.5398984117961229,hello team i want to delete my account and now the delivery is a week late kind regards
+B0_cnb,2093,vague,billing,account,0.28188807807172717,hey tehre can someone look at my order asap please
+B0_cnb,2096,two_topics,shipping,account,0.6839949852517955,good morning the delivery is a week ltae even though earlier i want to delete my account thanks
+B0_cnb,2100,vague,technical,billing,0.35057746277059576,nothing has changed since yetserday thanks
+B0_cnb,2104,two_topics,technical,account,0.5783019820020927,hello team please add a teammate to our workspace even though earlier notifications are not arriving this is frustrating
+B0_cnb,2110,vague,billing,technical,0.266983022047491,hello team it is still not working this is frustrating
+B0_cnb,2118,two_topics,shipping,technical,0.650680487952053,good morning the tracking number does not update and also the stie times out on login please help
+B0_cnb,2122,vague,billing,account,0.3276242349981799,can someone look at my order please help
+B0_cnb,2124,two_topics,billing,shipping,0.5137195745516182,hello team pelase update the card on file but first the courier left it at the wrong address this is frustrating
+B0_cnb,2130,two_topics,technical,billing,0.5497415194266478,hey there i cannot find the receipt in my email and now the app crashes when i open it tihs is frustrating
+B0_cnb,2132,two_topics,billing,technical,0.47025027773038264,the payment wnet through but shows unpaid but first search returns no results this is frustrating
+B0_cnb,2139,two_topics,account,technical,0.6648025388183783,good morinng my login details are not accepted but first the app crashes when i open it this is frustrating
+B0_cnb,2143,vague,billing,technical,0.4870899484642205,good morning this keeps happening thanks
+B0_cnb,2150,two_topics,technical,account,0.5076532605138591,good morning notifications are not arriving but first i want to delete my account please help
+B0_cnb,2152,two_topics,account,technical,0.6055713656861021,urgent my login details are not accepted even though earlier the export button does nothing thanks
+B0_cnb,2156,two_topics,technical,shipping,0.5113802236057451,hi the page keeps loading forever and also the courier left it at the wrong address kind regards
+B0_cnb,2165,two_topics,shipping,account,0.506153814271408,hello team the courier left it at the wrong address since someone else logged into my account
+B0_cnb,2167,two_topics,technical,account,0.49337284792653624,good morning sync stopped working after the update since please add a teammate to our workspace this is frustrating
+B0_cnb,2176,two_topics,account,shipping,0.4172110733036319,good morning my account is locked since the delivery is a week late
+B0_cnb,2185,two_topics,shipping,account,0.5987429557713329,hey there my package has not arrived even though earlier i want to delete my account please help
+B0_cnb,2186,two_topics,shipping,billing,0.47369541120519987,urgent the courier left it at the wrong address and now there is an unknown charge on my statement kind regards
+B0_cnb,2193,vague,account,technical,0.5133583840179156,hello team this keeps happening this is frustrating
+B0_cnb,2208,vague,billing,technical,0.5015769031656189,hi this keeps happening
+B0_cnb,2240,two_topics,technical,account,0.4784486916703285,hi i forgot my password and now the epxort button does nothing this is frustrating
+B0_cnb,2243,mislabeled,shipping,billing,0.7781996286995796,hi my subscription renewed without noitce this is frustrating
+B0_cnb,2254,two_topics,account,billing,0.5775346541937889,i want to delete my acocunt even though earlier i cannot find the receipt in my email
+B0_cnb,2261,two_topics,billing,technical,0.7125790797246946,good morning i was charged tiwce since the site times out on login asap please
+B0_cnb,2262,two_topics,account,shipping,0.5002747508669254,hi please change the email on my profile even though earlier an item was missing from the box please help
+B0_cnb,2263,two_topics,technical,billing,0.39759535157356757,hi the page keeps loading forever and also i want a refnud for last month
+B0_cnb,2264,two_topics,account,shipping,0.5387919957095083,hi please cahnge the email on my porfile even though earlier the courier left it at the wrnog address
+B0_cnb,2273,vague,billing,technical,0.5177950823047649,this keeps happening
+B0_cnb,2279,two_topics,technical,billing,0.5840378249159989,uregnt search returns no resluts even though earlier my subscription renewed without notice thanks
+B0_cnb,2282,single_topic,account,technical,0.3297391691975219,good morning i forogt my passowrd aasp please
+B0_cnb,2289,two_topics,technical,shipping,0.42182144838371377,hi my package has not arrived but first search returns no results this is frustrating
+B0_cnb,2291,vague,technical,billing,0.3579751612844769,hello taem i need help with my last request thanks
+B0_cnb,2307,vague,account,billing,0.39587312091984117,urgent ntohing has changed since yesterday please help
+B0_cnb,2309,two_topics,billing,technical,0.7559873473714614,hey there the export button does nothing and also i was cahrged twice please help
+B0_cnb,2316,vague,technical,billing,0.3316463033720811,urgent i need help with my last request this is frustrating
+B0_cnb,2317,two_topics,account,shipping,0.51788125975881,hi my login details are not accepted and now the courier left it at the wrong address tihs is frustrating
+B0_cnb,2324,two_topics,shipping,billing,0.7426855001251901,please update the crad on file and now the delievry is a week late thanks
+B0_cnb,2329,two_topics,billing,shipping,0.4051101195573171,hey tehre my subscription renewed without notice and now i need to change the delivery address knid regards
+B0_cnb,2338,two_topics,shipping,technical,0.7480075811317399,the delivery is a week late since the page keeps loading forever asap please
+B0_cnb,2339,two_topics,account,shipping,0.40591169911107317,hey there my account is locked since the delivery is a week late kind regards
+B0_cnb,2353,vague,account,billing,0.30738132065079493,i need help with my last request
+B0_cnb,2358,vague,technical,billing,0.29149139041236327,hey tehre i need help wtih my last reqeust knid regards
+B0_cnb,2365,two_topics,shipping,billing,0.46622156187340646,hello team my invoice amount is wrong since an item was missing from the box
+B0_cnb,2367,vague,technical,billing,0.3229604208201101,hey there nothing has changed since yesterday kind regards
+B0_cnb,2369,vague,technical,billing,0.3233672382447974,hey three can someone look at my order asap please
+B0_cnb,2374,two_topics,shipping,technical,0.6429387083180134,hi my order arirved damaged and also the payment pgae shows a server error
+B0_cnb,2384,vague,technical,billing,0.412051849801464,urgent nothing has changed since yesterday this is frustrating
+B0_cnb,2394,two_topics,technical,billing,0.5017398376166575,i cannot find the receipt in my email and also the app crashes when i open it thanks
+B0_cnb,2411,vague,account,technical,0.520374863704429,hi this keeps happening thanks
+B0_cnb,2415,two_topics,billing,technical,0.4384895500948758,hey there the page keeps loading forever and now my subscription renewed without notice kind regards
+B0_cnb,2417,two_topics,billing,technical,0.720841281543757,urgent i get an error on the checkout page even though earlier my inovice amount is wrong
+B0_cnb,2418,two_topics,technical,shipping,0.504642095031021,hey there search returns no results and now i need to change the delivery address this is frustrating
+B0_cnb,2426,mislabeled,billing,technical,0.86236247816782,hello team search returns no results thanks
+B0_cnb,2437,vague,account,billing,0.2868532140976086,hi i need help with my last request kind regards

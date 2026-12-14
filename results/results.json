@@ -1,0 +1,1567 @@
+{
+  "protocol": {
+    "rule": "mean paired gain > std; positive in >=4/5 folds; positive mean gain on all replication seeds",
+    "test_policy": "selection uses dev only; test scored once after the table is frozen",
+    "locked_seed": 314,
+    "replication_seeds": [
+      43,
+      104,
+      2025
+    ]
+  },
+  "environment": {
+    "python": "3.15.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "cv_folds": 5,
+    "bootstrap_reps": 2000,
+    "bootstrap_seed": 2026,
+    "locked_seed": 314,
+    "replication_seeds": [
+      43,
+      104,
+      2025
+    ],
+    "decision_rule": "mean paired gain > std; positive in >=4/5 folds; positive mean gain on all replication seeds"
+  },
+  "dataset": {
+    "source": "/Users/apple/Desktop/30_day_learning/Day 10/data/tickets.csv",
+    "rows_after_clean": 2259,
+    "dev": 1920,
+    "test": 339,
+    "dev_dates": [
+      "2025-01-01",
+      "2025-10-28"
+    ],
+    "test_dates": [
+      "2025-10-28",
+      "2025-12-31"
+    ],
+    "dev_class_counts": {
+      "account": 340,
+      "billing": 618,
+      "shipping": 211,
+      "technical": 751
+    },
+    "test_class_counts": {
+      "account": 54,
+      "billing": 111,
+      "shipping": 58,
+      "technical": 116
+    }
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "train_rows": 320,
+      "val_rows": 320,
+      "train_last_index": 319,
+      "val_first_index": 320
+    },
+    {
+      "fold": 1,
+      "train_rows": 640,
+      "val_rows": 320,
+      "train_last_index": 639,
+      "val_first_index": 640
+    },
+    {
+      "fold": 2,
+      "train_rows": 960,
+      "val_rows": 320,
+      "train_last_index": 959,
+      "val_first_index": 960
+    },
+    {
+      "fold": 3,
+      "train_rows": 1280,
+      "val_rows": 320,
+      "train_last_index": 1279,
+      "val_first_index": 1280
+    },
+    {
+      "fold": 4,
+      "train_rows": 1600,
+      "val_rows": 320,
+      "train_last_index": 1599,
+      "val_first_index": 1600
+    }
+  ],
+  "experiments": [
+    {
+      "id": "B0_cnb",
+      "factor": "reference: Day 9 Complement NB",
+      "reference": "-",
+      "config_fingerprint": "6ffbf283bc1e",
+      "config": {
+        "model": "ComplementNB",
+        "alpha": 1.0,
+        "vectorizer": "tfidf word 1-2, min_df=2",
+        "metadata": true
+      },
+      "macro_f1_mean": 0.7735,
+      "macro_f1_std": 0.0328,
+      "accuracy_mean": 0.8006,
+      "delta_mean": null,
+      "delta_std": null,
+      "delta_folds": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "positive_folds": null,
+      "delta_vs_baseline_mean": 0.0,
+      "delta_vs_baseline_std": 0.0,
+      "passes_rule": null,
+      "rule_check": "reference",
+      "replication": null,
+      "notes": "Day 9 chosen model; all deltas are measured against this row.",
+      "decision": "reference"
+    },
+    {
+      "id": "E1_min_df_1",
+      "factor": "preprocessing: min_df 1",
+      "reference": "B0_cnb",
+      "config_fingerprint": "decb59052f50",
+      "config": {
+        "model": "ComplementNB",
+        "min_df": 1
+      },
+      "macro_f1_mean": 0.7843,
+      "macro_f1_std": 0.0286,
+      "accuracy_mean": 0.8106,
+      "delta_mean": 0.0108,
+      "delta_std": 0.0049,
+      "delta_folds": [
+        0.0099,
+        0.0174,
+        0.0071,
+        0.0055,
+        0.0141
+      ],
+      "positive_folds": 5,
+      "delta_vs_baseline_mean": 0.0108,
+      "delta_vs_baseline_std": 0.0049,
+      "passes_rule": true,
+      "rule_check": "passes rule",
+      "replication": {
+        "43": {
+          "base_macro_f1_mean": 0.7643,
+          "macro_f1_mean": 0.7649,
+          "gain_mean": 0.0005,
+          "gain_std": 0.0195,
+          "positive_folds": 4,
+          "dev_rows": 1936
+        },
+        "104": {
+          "base_macro_f1_mean": 0.7827,
+          "macro_f1_mean": 0.7918,
+          "gain_mean": 0.0091,
+          "gain_std": 0.01,
+          "positive_folds": 4,
+          "dev_rows": 1914
+        },
+        "2025": {
+          "base_macro_f1_mean": 0.7711,
+          "macro_f1_mean": 0.7691,
+          "gain_mean": -0.002,
+          "gain_std": 0.0044,
+          "positive_folds": 1,
+          "dev_rows": 1882
+        }
+      },
+      "notes": "Keeps hapax and typo'd tokens. Promising on seed 42, so it must replicate.",
+      "decision": "rejected: failed replication on seed 2025"
+    },
+    {
+      "id": "E2_word_plus_char",
+      "factor": "preprocessing: word + char grams",
+      "reference": "B0_cnb",
+      "config_fingerprint": "faaafe0b9298",
+      "config": {
+        "model": "ComplementNB",
+        "vectorizer": "word + char_wb 3-5"
+      },
+      "macro_f1_mean": 0.7667,
+      "macro_f1_std": 0.0351,
+      "accuracy_mean": 0.7919,
+      "delta_mean": -0.0068,
+      "delta_std": 0.0072,
+      "delta_folds": [
+        -0.015,
+        0.0006,
+        -0.0025,
+        -0.0029,
+        -0.0141
+      ],
+      "positive_folds": 1,
+      "delta_vs_baseline_mean": -0.0068,
+      "delta_vs_baseline_std": 0.0072,
+      "passes_rule": false,
+      "rule_check": "mean gain not above fold std; positive in only 1/5 folds",
+      "replication": null,
+      "notes": "Direct test of the Day 9 hypothesis that typos drive errors.",
+      "decision": "rejected: negative dev gain"
+    },
+    {
+      "id": "E3_text_only",
+      "factor": "feature ablation: text only",
+      "reference": "B0_cnb",
+      "config_fingerprint": "54e50d44dd47",
+      "config": {
+        "model": "ComplementNB",
+        "metadata": false
+      },
+      "macro_f1_mean": 0.773,
+      "macro_f1_std": 0.0333,
+      "accuracy_mean": 0.8,
+      "delta_mean": -0.0005,
+      "delta_std": 0.0039,
+      "delta_folds": [
+        0.0037,
+        -0.003,
+        -0.0059,
+        0.0014,
+        0.0014
+      ],
+      "positive_folds": 3,
+      "delta_vs_baseline_mean": -0.0005,
+      "delta_vs_baseline_std": 0.0039,
+      "passes_rule": false,
+      "rule_check": "mean gain not above fold std; positive in only 3/5 folds",
+      "replication": null,
+      "notes": "Day 9 found the metadata is random; this checks whether dropping it matters.",
+      "decision": "rejected: no measurable effect"
+    },
+    {
+      "id": "E4_cnb_alpha_nested",
+      "factor": "tuning: CNB alpha (nested)",
+      "reference": "B0_cnb",
+      "config_fingerprint": "6170849e9e82",
+      "config": {
+        "model": "ComplementNB",
+        "alpha": "chosen by 3-fold inner CV",
+        "grid": [
+          0.1,
+          0.2,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          3.0
+        ]
+      },
+      "macro_f1_mean": 0.7792,
+      "macro_f1_std": 0.0392,
+      "accuracy_mean": 0.8031,
+      "delta_mean": 0.0057,
+      "delta_std": 0.0076,
+      "delta_folds": [
+        0.0072,
+        0.0014,
+        0.0014,
+        0.0183,
+        0.0
+      ],
+      "positive_folds": 4,
+      "delta_vs_baseline_mean": 0.0057,
+      "delta_vs_baseline_std": 0.0076,
+      "passes_rule": false,
+      "rule_check": "mean gain not above fold std",
+      "replication": null,
+      "notes": "Inner-fold alpha selection; no outer validation row helps choose it.",
+      "decision": "rejected: fails pre-registered rule"
+    },
+    {
+      "id": "E5_logreg_c_nested",
+      "factor": "tuning: logistic C (nested)",
+      "reference": "B0_cnb",
+      "config_fingerprint": "9fde8ccd6c55",
+      "config": {
+        "model": "LogisticRegression",
+        "C": "chosen by 3-fold inner CV",
+        "grid": [
+          0.1,
+          0.3,
+          1.0,
+          3.0,
+          10.0,
+          30.0
+        ],
+        "class_weight": "balanced"
+      },
+      "macro_f1_mean": 0.7553,
+      "macro_f1_std": 0.0206,
+      "accuracy_mean": 0.7762,
+      "delta_mean": -0.0182,
+      "delta_std": 0.0149,
+      "delta_folds": [
+        -0.0041,
+        -0.002,
+        -0.0291,
+        -0.0356,
+        -0.0203
+      ],
+      "positive_folds": 0,
+      "delta_vs_baseline_mean": -0.0182,
+      "delta_vs_baseline_std": 0.0149,
+      "passes_rule": false,
+      "rule_check": "mean gain not above fold std; positive in only 0/5 folds",
+      "replication": null,
+      "notes": "Inner-fold C selection, keeping Day 9's balanced-weight policy.",
+      "decision": "rejected: below baseline"
+    },
+    {
+      "id": "E6_svm_balanced_c1",
+      "factor": "model: LinearSVC, balanced",
+      "reference": "B0_cnb",
+      "config_fingerprint": "69b39a64419c",
+      "config": {
+        "model": "LinearSVC",
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "macro_f1_mean": 0.764,
+      "macro_f1_std": 0.0348,
+      "accuracy_mean": 0.7869,
+      "delta_mean": -0.0095,
+      "delta_std": 0.0136,
+      "delta_folds": [
+        0.0115,
+        -0.0108,
+        -0.0119,
+        -0.0098,
+        -0.0265
+      ],
+      "positive_folds": 1,
+      "delta_vs_baseline_mean": -0.0095,
+      "delta_vs_baseline_std": 0.0136,
+      "passes_rule": false,
+      "rule_check": "mean gain not above fold std; positive in only 1/5 folds",
+      "replication": null,
+      "notes": "Model family change while holding Day 9's weighting policy.",
+      "decision": "rejected: balanced weights hurt macro-F1"
+    },
+    {
+      "id": "E7_svm_unweighted_c1",
+      "factor": "model: LinearSVC, unweighted, C=1",
+      "reference": "B0_cnb",
+      "config_fingerprint": "24d046937fdf",
+      "config": {
+        "model": "LinearSVC",
+        "C": 1.0,
+        "class_weight": null,
+        "max_iter": 20000
+      },
+      "macro_f1_mean": 0.7915,
+      "macro_f1_std": 0.0276,
+      "accuracy_mean": 0.8113,
+      "delta_mean": 0.018,
+      "delta_std": 0.0099,
+      "delta_folds": [
+        0.0212,
+        0.0306,
+        0.0036,
+        0.0146,
+        0.0202
+      ],
+      "positive_folds": 5,
+      "delta_vs_baseline_mean": 0.018,
+      "delta_vs_baseline_std": 0.0099,
+      "passes_rule": true,
+      "rule_check": "passes rule",
+      "replication": {
+        "43": {
+          "base_macro_f1_mean": 0.7643,
+          "macro_f1_mean": 0.7786,
+          "gain_mean": 0.0143,
+          "gain_std": 0.0171,
+          "positive_folds": 4,
+          "dev_rows": 1936
+        },
+        "104": {
+          "base_macro_f1_mean": 0.7827,
+          "macro_f1_mean": 0.8066,
+          "gain_mean": 0.0239,
+          "gain_std": 0.0061,
+          "positive_folds": 5,
+          "dev_rows": 1914
+        },
+        "2025": {
+          "base_macro_f1_mean": 0.7711,
+          "macro_f1_mean": 0.7817,
+          "gain_mean": 0.0105,
+          "gain_std": 0.0179,
+          "positive_folds": 4,
+          "dev_rows": 1882
+        }
+      },
+      "notes": "Remove class weights; default C=1, which is also the library default.",
+      "decision": "selected on dev + replication; locked test neutral (no proven gain)"
+    },
+    {
+      "id": "E8_svm_c_nested",
+      "factor": "tuning: LinearSVC C (nested)",
+      "reference": "E7_svm_unweighted_c1",
+      "config_fingerprint": "4fa8617dcf89",
+      "config": {
+        "model": "LinearSVC",
+        "C": "chosen by 3-fold inner CV",
+        "grid": [
+          0.1,
+          0.3,
+          1.0,
+          3.0,
+          10.0
+        ],
+        "class_weight": null
+      },
+      "macro_f1_mean": 0.796,
+      "macro_f1_std": 0.0273,
+      "accuracy_mean": 0.8144,
+      "delta_mean": 0.0045,
+      "delta_std": 0.0101,
+      "delta_folds": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0225
+      ],
+      "positive_folds": 1,
+      "delta_vs_baseline_mean": 0.0226,
+      "delta_vs_baseline_std": 0.015,
+      "passes_rule": false,
+      "rule_check": "mean gain not above fold std; positive in only 1/5 folds",
+      "replication": null,
+      "notes": "Sensitivity check: tune C inside each fold; compare with E7, one factor.",
+      "decision": "not adopted: no reliable gain over E7 (sensitivity only)"
+    },
+    {
+      "id": "E9_svm_shipping_weight_2",
+      "factor": "class weight: shipping x2",
+      "reference": "E7_svm_unweighted_c1",
+      "config_fingerprint": "2663200bab15",
+      "config": {
+        "model": "LinearSVC",
+        "C": 1.0,
+        "class_weight": {
+          "shipping": 2.0,
+          "others": 1.0
+        }
+      },
+      "macro_f1_mean": 0.7832,
+      "macro_f1_std": 0.0316,
+      "accuracy_mean": 0.805,
+      "delta_mean": -0.0084,
+      "delta_std": 0.0124,
+      "delta_folds": [
+        0.0106,
+        -0.0218,
+        -0.0065,
+        -0.0076,
+        -0.0165
+      ],
+      "positive_folds": 1,
+      "delta_vs_baseline_mean": 0.0097,
+      "delta_vs_baseline_std": 0.0132,
+      "passes_rule": false,
+      "rule_check": "mean gain not above fold std; positive in only 1/5 folds",
+      "replication": null,
+      "notes": "Cost-sensitive up-weight of the rare class, model unchanged.",
+      "decision": "rejected: rare-class up-weight hurts macro-F1"
+    },
+    {
+      "id": "E10_svm_shipping_boost_1.2",
+      "factor": "decision rule: shipping score x1.2",
+      "reference": "E7_svm_unweighted_c1",
+      "config_fingerprint": "7a570acd834b",
+      "config": {
+        "model": "LinearSVC",
+        "C": 1.0,
+        "class_weight": null,
+        "decision_rule": "argmax(score + log(1.2) on shipping)"
+      },
+      "macro_f1_mean": 0.7863,
+      "macro_f1_std": 0.0293,
+      "accuracy_mean": 0.8075,
+      "delta_mean": -0.0052,
+      "delta_std": 0.0093,
+      "delta_folds": [
+        0.0095,
+        -0.0164,
+        -0.0066,
+        -0.0063,
+        -0.0062
+      ],
+      "positive_folds": 1,
+      "delta_vs_baseline_mean": 0.0129,
+      "delta_vs_baseline_std": 0.0122,
+      "passes_rule": false,
+      "rule_check": "mean gain not above fold std; positive in only 1/5 folds",
+      "replication": null,
+      "notes": "Pure decision-rule change on the frozen E7 scores.",
+      "decision": "rejected for macro-F1; trade-off logged"
+    }
+  ],
+  "replication": {
+    "cnb_min_df1": {
+      "43": {
+        "base_macro_f1_mean": 0.7643,
+        "macro_f1_mean": 0.7649,
+        "gain_mean": 0.0005,
+        "gain_std": 0.0195,
+        "positive_folds": 4,
+        "dev_rows": 1936
+      },
+      "104": {
+        "base_macro_f1_mean": 0.7827,
+        "macro_f1_mean": 0.7918,
+        "gain_mean": 0.0091,
+        "gain_std": 0.01,
+        "positive_folds": 4,
+        "dev_rows": 1914
+      },
+      "2025": {
+        "base_macro_f1_mean": 0.7711,
+        "macro_f1_mean": 0.7691,
+        "gain_mean": -0.002,
+        "gain_std": 0.0044,
+        "positive_folds": 1,
+        "dev_rows": 1882
+      }
+    },
+    "svm_unweighted_c1": {
+      "43": {
+        "base_macro_f1_mean": 0.7643,
+        "macro_f1_mean": 0.7786,
+        "gain_mean": 0.0143,
+        "gain_std": 0.0171,
+        "positive_folds": 4,
+        "dev_rows": 1936
+      },
+      "104": {
+        "base_macro_f1_mean": 0.7827,
+        "macro_f1_mean": 0.8066,
+        "gain_mean": 0.0239,
+        "gain_std": 0.0061,
+        "positive_folds": 5,
+        "dev_rows": 1914
+      },
+      "2025": {
+        "base_macro_f1_mean": 0.7711,
+        "macro_f1_mean": 0.7817,
+        "gain_mean": 0.0105,
+        "gain_std": 0.0179,
+        "positive_folds": 4,
+        "dev_rows": 1882
+      }
+    }
+  },
+  "class_weight_study": {
+    "balanced_vs_unweighted": {
+      "balanced_macro_f1": 0.764,
+      "unweighted_macro_f1": 0.7915
+    },
+    "shipping_weight_2_macro_f1": 0.7832,
+    "shipping_weight_2_per_class": {
+      "precision": 0.6902,
+      "recall": 0.7056,
+      "f1": 0.6978,
+      "support": 180
+    }
+  },
+  "rare_class_boost": [
+    {
+      "shipping_boost": 1.0,
+      "macro_f1_mean": 0.7915,
+      "macro_f1_std": 0.0276,
+      "accuracy_mean": 0.8113,
+      "shipping_precision": 0.7625,
+      "shipping_recall": 0.6778,
+      "shipping_f1": 0.7176,
+      "account_f1": 0.7885,
+      "technical_f1": 0.839,
+      "macro_f1_folds": [
+        0.7795,
+        0.7705,
+        0.787,
+        0.8398,
+        0.7809
+      ],
+      "accuracy_folds": [
+        0.8156,
+        0.8,
+        0.7906,
+        0.8438,
+        0.8063
+      ]
+    },
+    {
+      "shipping_boost": 1.1,
+      "macro_f1_mean": 0.7888,
+      "macro_f1_std": 0.0279,
+      "accuracy_mean": 0.8094,
+      "shipping_precision": 0.7353,
+      "shipping_recall": 0.6944,
+      "shipping_f1": 0.7143,
+      "account_f1": 0.7842,
+      "technical_f1": 0.8375,
+      "macro_f1_folds": [
+        0.7915,
+        0.7602,
+        0.787,
+        0.8335,
+        0.772
+      ],
+      "accuracy_folds": [
+        0.8219,
+        0.7937,
+        0.7906,
+        0.8406,
+        0.8
+      ]
+    },
+    {
+      "shipping_boost": 1.2,
+      "macro_f1_mean": 0.7863,
+      "macro_f1_std": 0.0293,
+      "accuracy_mean": 0.8075,
+      "shipping_precision": 0.7056,
+      "shipping_recall": 0.7056,
+      "shipping_f1": 0.7056,
+      "account_f1": 0.7834,
+      "technical_f1": 0.8354,
+      "macro_f1_folds": [
+        0.789,
+        0.7541,
+        0.7804,
+        0.8335,
+        0.7747
+      ],
+      "accuracy_folds": [
+        0.8187,
+        0.7906,
+        0.7875,
+        0.8406,
+        0.8
+      ]
+    },
+    {
+      "shipping_boost": 1.3,
+      "macro_f1_mean": 0.7788,
+      "macro_f1_std": 0.0232,
+      "accuracy_mean": 0.8006,
+      "shipping_precision": 0.6615,
+      "shipping_recall": 0.7167,
+      "shipping_f1": 0.688,
+      "account_f1": 0.779,
+      "technical_f1": 0.8278,
+      "macro_f1_folds": [
+        0.7804,
+        0.7597,
+        0.7756,
+        0.8171,
+        0.7612
+      ],
+      "accuracy_folds": [
+        0.8125,
+        0.7906,
+        0.7844,
+        0.8281,
+        0.7875
+      ]
+    },
+    {
+      "shipping_boost": 1.5,
+      "macro_f1_mean": 0.7674,
+      "macro_f1_std": 0.0261,
+      "accuracy_mean": 0.7919,
+      "shipping_precision": 0.5929,
+      "shipping_recall": 0.7444,
+      "shipping_f1": 0.6601,
+      "account_f1": 0.7751,
+      "technical_f1": 0.8257,
+      "macro_f1_folds": [
+        0.7679,
+        0.7365,
+        0.7721,
+        0.8069,
+        0.7535
+      ],
+      "accuracy_folds": [
+        0.8031,
+        0.775,
+        0.7812,
+        0.8219,
+        0.7781
+      ]
+    },
+    {
+      "shipping_boost": 2.0,
+      "macro_f1_mean": 0.7348,
+      "macro_f1_std": 0.0316,
+      "accuracy_mean": 0.7638,
+      "shipping_precision": 0.4689,
+      "shipping_recall": 0.7944,
+      "shipping_f1": 0.5897,
+      "account_f1": 0.7524,
+      "technical_f1": 0.8064,
+      "macro_f1_folds": [
+        0.7119,
+        0.7076,
+        0.7467,
+        0.7843,
+        0.7234
+      ],
+      "accuracy_folds": [
+        0.7625,
+        0.7469,
+        0.7562,
+        0.8031,
+        0.75
+      ]
+    }
+  ],
+  "learning_curve": {
+    "baseline": {
+      "label": "B0_cnb",
+      "points": [
+        {
+          "fraction": 0.2,
+          "train_rows": 192,
+          "train_mean": 0.8331,
+          "train_std": 0.0455,
+          "val_mean": 0.6279,
+          "val_std": 0.1276
+        },
+        {
+          "fraction": 0.4,
+          "train_rows": 384,
+          "train_mean": 0.845,
+          "train_std": 0.0085,
+          "val_mean": 0.7356,
+          "val_std": 0.0501
+        },
+        {
+          "fraction": 0.6,
+          "train_rows": 576,
+          "train_mean": 0.8473,
+          "train_std": 0.0135,
+          "val_mean": 0.7636,
+          "val_std": 0.0399
+        },
+        {
+          "fraction": 0.8,
+          "train_rows": 768,
+          "train_mean": 0.8374,
+          "train_std": 0.0048,
+          "val_mean": 0.7681,
+          "val_std": 0.027
+        },
+        {
+          "fraction": 1.0,
+          "train_rows": 960,
+          "train_mean": 0.8461,
+          "train_std": 0.0074,
+          "val_mean": 0.7735,
+          "val_std": 0.0328
+        }
+      ]
+    },
+    "final": {
+      "label": "E7_svm_unweighted_c1",
+      "points": [
+        {
+          "fraction": 0.2,
+          "train_rows": 192,
+          "train_mean": 0.965,
+          "train_std": 0.024,
+          "val_mean": 0.6565,
+          "val_std": 0.0858
+        },
+        {
+          "fraction": 0.4,
+          "train_rows": 384,
+          "train_mean": 0.9468,
+          "train_std": 0.0151,
+          "val_mean": 0.7456,
+          "val_std": 0.0622
+        },
+        {
+          "fraction": 0.6,
+          "train_rows": 576,
+          "train_mean": 0.9445,
+          "train_std": 0.0132,
+          "val_mean": 0.7786,
+          "val_std": 0.0479
+        },
+        {
+          "fraction": 0.8,
+          "train_rows": 768,
+          "train_mean": 0.9422,
+          "train_std": 0.0019,
+          "val_mean": 0.7841,
+          "val_std": 0.0335
+        },
+        {
+          "fraction": 1.0,
+          "train_rows": 960,
+          "train_mean": 0.9425,
+          "train_std": 0.0027,
+          "val_mean": 0.7915,
+          "val_std": 0.0276
+        }
+      ]
+    }
+  },
+  "baseline": {
+    "cv": {
+      "macro_f1_mean": 0.7735,
+      "macro_f1_std": 0.0328,
+      "accuracy_mean": 0.8006,
+      "macro_f1_folds": [
+        0.7582,
+        0.7399,
+        0.7833,
+        0.8252,
+        0.7607
+      ],
+      "chosen_hyperparameters": null
+    },
+    "per_class": {
+      "account": {
+        "precision": 0.75,
+        "recall": 0.7576,
+        "f1": 0.7538,
+        "support": 297
+      },
+      "billing": {
+        "precision": 0.8075,
+        "recall": 0.8521,
+        "f1": 0.8292,
+        "support": 507
+      },
+      "shipping": {
+        "precision": 0.6739,
+        "recall": 0.6889,
+        "f1": 0.6813,
+        "support": 180
+      },
+      "technical": {
+        "precision": 0.8606,
+        "recall": 0.8117,
+        "f1": 0.8354,
+        "support": 616
+      }
+    },
+    "errors_by_kind": [
+      {
+        "kind": "mislabeled",
+        "errors": 41,
+        "tickets": 43,
+        "rate": 0.953
+      },
+      {
+        "kind": "single_topic",
+        "errors": 12,
+        "tickets": 991,
+        "rate": 0.012
+      },
+      {
+        "kind": "two_topics",
+        "errors": 165,
+        "tickets": 426,
+        "rate": 0.387
+      },
+      {
+        "kind": "vague",
+        "errors": 101,
+        "tickets": 140,
+        "rate": 0.721
+      }
+    ],
+    "confusion": {
+      "labels": [
+        "account",
+        "billing",
+        "shipping",
+        "technical"
+      ],
+      "matrix": [
+        [
+          225,
+          30,
+          19,
+          23
+        ],
+        [
+          21,
+          432,
+          18,
+          36
+        ],
+        [
+          16,
+          18,
+          124,
+          22
+        ],
+        [
+          38,
+          55,
+          23,
+          500
+        ]
+      ]
+    },
+    "confidence_deciles": [
+      {
+        "decile": 1,
+        "tickets": 160,
+        "mean_confidence": 0.3294,
+        "error_rate": 0.6
+      },
+      {
+        "decile": 2,
+        "tickets": 160,
+        "mean_confidence": 0.4283,
+        "error_rate": 0.4375
+      },
+      {
+        "decile": 3,
+        "tickets": 160,
+        "mean_confidence": 0.5066,
+        "error_rate": 0.325
+      },
+      {
+        "decile": 4,
+        "tickets": 160,
+        "mean_confidence": 0.5752,
+        "error_rate": 0.2313
+      },
+      {
+        "decile": 5,
+        "tickets": 160,
+        "mean_confidence": 0.6383,
+        "error_rate": 0.1625
+      },
+      {
+        "decile": 6,
+        "tickets": 160,
+        "mean_confidence": 0.7078,
+        "error_rate": 0.1125
+      },
+      {
+        "decile": 7,
+        "tickets": 160,
+        "mean_confidence": 0.7743,
+        "error_rate": 0.0375
+      },
+      {
+        "decile": 8,
+        "tickets": 160,
+        "mean_confidence": 0.8336,
+        "error_rate": 0.0125
+      },
+      {
+        "decile": 9,
+        "tickets": 160,
+        "mean_confidence": 0.88,
+        "error_rate": 0.0437
+      },
+      {
+        "decile": 10,
+        "tickets": 160,
+        "mean_confidence": 0.9266,
+        "error_rate": 0.0312
+      }
+    ]
+  },
+  "final": {
+    "chosen": "E7_svm_unweighted_c1",
+    "deployment_default": "B0_cnb",
+    "selection_basis": "E7 passes the pre-registered rule on dev and replicates on all three fresh seeds; nested C tuning gave no reliable increment, so the default C=1 was retained. The locked test then failed to confirm the gain, so no deployment claim is made.",
+    "claim": "No reliable improvement is claimed. The unweighted LinearSVC's dev gain (+0.018, 95% CI 0.0003 to 0.0326) and the historical-test point estimate (+0.0227) are not confirmed by the locked fresh-seed test (-0.0032, 95% CI -0.0400 to +0.0322). Retain the Day 9 CNB as the safe default until a larger confirmatory test is available.",
+    "config": {
+      "model": "LinearSVC",
+      "C": 1.0,
+      "class_weight": null,
+      "vectorizer": "TF-IDF word 1-2, min_df=2",
+      "metadata": [
+        "channel",
+        "priority"
+      ]
+    },
+    "dev_cv": {
+      "macro_f1_mean": 0.7915,
+      "macro_f1_std": 0.0276,
+      "accuracy_mean": 0.8113,
+      "macro_f1_folds": [
+        0.7795,
+        0.7705,
+        0.787,
+        0.8398,
+        0.7809
+      ],
+      "per_class": {
+        "account": {
+          "precision": 0.8429,
+          "recall": 0.7407,
+          "f1": 0.7885,
+          "support": 297
+        },
+        "billing": {
+          "precision": 0.7866,
+          "recall": 0.858,
+          "f1": 0.8208,
+          "support": 507
+        },
+        "shipping": {
+          "precision": 0.7625,
+          "recall": 0.6778,
+          "f1": 0.7176,
+          "support": 180
+        },
+        "technical": {
+          "precision": 0.8323,
+          "recall": 0.8458,
+          "f1": 0.839,
+          "support": 616
+        }
+      }
+    },
+    "paired_vs_baseline": {
+      "mean": 0.018,
+      "std": 0.0099,
+      "positive": 5,
+      "n": 5,
+      "fold_deltas": [
+        0.0212,
+        0.0306,
+        0.0036,
+        0.0146,
+        0.0202
+      ]
+    },
+    "bootstrap_vs_baseline": {
+      "observed": 0.0166,
+      "mean": 0.0162,
+      "ci95_low": 0.0003,
+      "ci95_high": 0.0326,
+      "reps": 2000,
+      "seed": 2026
+    },
+    "nested_tuning_sensitivity": {
+      "macro_f1_mean": 0.796,
+      "macro_f1_std": 0.0273,
+      "accuracy_mean": 0.8144,
+      "macro_f1_folds": [
+        0.7795,
+        0.7705,
+        0.787,
+        0.8398,
+        0.8035
+      ],
+      "chosen_hyperparameters": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.3
+      ]
+    },
+    "learning_curve": {
+      "baseline": {
+        "label": "B0_cnb",
+        "points": [
+          {
+            "fraction": 0.2,
+            "train_rows": 192,
+            "train_mean": 0.8331,
+            "train_std": 0.0455,
+            "val_mean": 0.6279,
+            "val_std": 0.1276
+          },
+          {
+            "fraction": 0.4,
+            "train_rows": 384,
+            "train_mean": 0.845,
+            "train_std": 0.0085,
+            "val_mean": 0.7356,
+            "val_std": 0.0501
+          },
+          {
+            "fraction": 0.6,
+            "train_rows": 576,
+            "train_mean": 0.8473,
+            "train_std": 0.0135,
+            "val_mean": 0.7636,
+            "val_std": 0.0399
+          },
+          {
+            "fraction": 0.8,
+            "train_rows": 768,
+            "train_mean": 0.8374,
+            "train_std": 0.0048,
+            "val_mean": 0.7681,
+            "val_std": 0.027
+          },
+          {
+            "fraction": 1.0,
+            "train_rows": 960,
+            "train_mean": 0.8461,
+            "train_std": 0.0074,
+            "val_mean": 0.7735,
+            "val_std": 0.0328
+          }
+        ]
+      },
+      "final": {
+        "label": "E7_svm_unweighted_c1",
+        "points": [
+          {
+            "fraction": 0.2,
+            "train_rows": 192,
+            "train_mean": 0.965,
+            "train_std": 0.024,
+            "val_mean": 0.6565,
+            "val_std": 0.0858
+          },
+          {
+            "fraction": 0.4,
+            "train_rows": 384,
+            "train_mean": 0.9468,
+            "train_std": 0.0151,
+            "val_mean": 0.7456,
+            "val_std": 0.0622
+          },
+          {
+            "fraction": 0.6,
+            "train_rows": 576,
+            "train_mean": 0.9445,
+            "train_std": 0.0132,
+            "val_mean": 0.7786,
+            "val_std": 0.0479
+          },
+          {
+            "fraction": 0.8,
+            "train_rows": 768,
+            "train_mean": 0.9422,
+            "train_std": 0.0019,
+            "val_mean": 0.7841,
+            "val_std": 0.0335
+          },
+          {
+            "fraction": 1.0,
+            "train_rows": 960,
+            "train_mean": 0.9425,
+            "train_std": 0.0027,
+            "val_mean": 0.7915,
+            "val_std": 0.0276
+          }
+        ]
+      }
+    },
+    "errors_by_kind": {
+      "B0_cnb": [
+        {
+          "kind": "mislabeled",
+          "errors": 41,
+          "tickets": 43,
+          "rate": 0.953
+        },
+        {
+          "kind": "single_topic",
+          "errors": 12,
+          "tickets": 991,
+          "rate": 0.012
+        },
+        {
+          "kind": "two_topics",
+          "errors": 165,
+          "tickets": 426,
+          "rate": 0.387
+        },
+        {
+          "kind": "vague",
+          "errors": 101,
+          "tickets": 140,
+          "rate": 0.721
+        }
+      ],
+      "E7_svm_unweighted_c1": [
+        {
+          "kind": "mislabeled",
+          "errors": 43,
+          "tickets": 43,
+          "rate": 1.0
+        },
+        {
+          "kind": "single_topic",
+          "errors": 12,
+          "tickets": 991,
+          "rate": 0.012
+        },
+        {
+          "kind": "two_topics",
+          "errors": 161,
+          "tickets": 426,
+          "rate": 0.378
+        },
+        {
+          "kind": "vague",
+          "errors": 86,
+          "tickets": 140,
+          "rate": 0.614
+        }
+      ]
+    },
+    "error_agreement": {
+      "both_wrong": 238,
+      "only_baseline_wrong": 81,
+      "only_final_wrong": 64
+    },
+    "confidence_deciles": [
+      {
+        "decile": 1,
+        "tickets": 160,
+        "mean_confidence": 0.1034,
+        "error_rate": 0.525
+      },
+      {
+        "decile": 2,
+        "tickets": 160,
+        "mean_confidence": 0.3315,
+        "error_rate": 0.4313
+      },
+      {
+        "decile": 3,
+        "tickets": 160,
+        "mean_confidence": 0.5668,
+        "error_rate": 0.4
+      },
+      {
+        "decile": 4,
+        "tickets": 160,
+        "mean_confidence": 0.8565,
+        "error_rate": 0.2625
+      },
+      {
+        "decile": 5,
+        "tickets": 160,
+        "mean_confidence": 1.1406,
+        "error_rate": 0.0813
+      },
+      {
+        "decile": 6,
+        "tickets": 160,
+        "mean_confidence": 1.4127,
+        "error_rate": 0.0688
+      },
+      {
+        "decile": 7,
+        "tickets": 160,
+        "mean_confidence": 1.6412,
+        "error_rate": 0.0375
+      },
+      {
+        "decile": 8,
+        "tickets": 160,
+        "mean_confidence": 1.8368,
+        "error_rate": 0.0312
+      },
+      {
+        "decile": 9,
+        "tickets": 160,
+        "mean_confidence": 2.0364,
+        "error_rate": 0.0437
+      },
+      {
+        "decile": 10,
+        "tickets": 160,
+        "mean_confidence": 2.3989,
+        "error_rate": 0.0063
+      }
+    ],
+    "coverage_curve": [
+      {
+        "coverage": 0.1,
+        "tickets": 160,
+        "auto_route_error_rate": 0.0063
+      },
+      {
+        "coverage": 0.2,
+        "tickets": 320,
+        "auto_route_error_rate": 0.025
+      },
+      {
+        "coverage": 0.3,
+        "tickets": 480,
+        "auto_route_error_rate": 0.0271
+      },
+      {
+        "coverage": 0.4,
+        "tickets": 640,
+        "auto_route_error_rate": 0.0297
+      },
+      {
+        "coverage": 0.5,
+        "tickets": 800,
+        "auto_route_error_rate": 0.0375
+      },
+      {
+        "coverage": 0.6,
+        "tickets": 960,
+        "auto_route_error_rate": 0.0448
+      },
+      {
+        "coverage": 0.7,
+        "tickets": 1120,
+        "auto_route_error_rate": 0.0759
+      },
+      {
+        "coverage": 0.8,
+        "tickets": 1280,
+        "auto_route_error_rate": 0.1164
+      },
+      {
+        "coverage": 0.9,
+        "tickets": 1440,
+        "auto_route_error_rate": 0.1514
+      },
+      {
+        "coverage": 1.0,
+        "tickets": 1600,
+        "auto_route_error_rate": 0.1888
+      }
+    ],
+    "historical_test": {
+      "rows": 339,
+      "accuracy": 0.7965,
+      "macro_f1": 0.7797,
+      "per_class": {
+        "account": {
+          "precision": 0.7037,
+          "recall": 0.7037,
+          "f1": 0.7037,
+          "support": 54
+        },
+        "billing": {
+          "precision": 0.8017,
+          "recall": 0.8378,
+          "f1": 0.8194,
+          "support": 111
+        },
+        "shipping": {
+          "precision": 0.9268,
+          "recall": 0.6552,
+          "f1": 0.7677,
+          "support": 58
+        },
+        "technical": {
+          "precision": 0.7891,
+          "recall": 0.8707,
+          "f1": 0.8279,
+          "support": 116
+        }
+      },
+      "confusion": {
+        "labels": [
+          "account",
+          "billing",
+          "shipping",
+          "technical"
+        ],
+        "matrix": [
+          [
+            38,
+            6,
+            3,
+            7
+          ],
+          [
+            6,
+            93,
+            0,
+            12
+          ],
+          [
+            3,
+            9,
+            38,
+            8
+          ],
+          [
+            7,
+            8,
+            0,
+            101
+          ]
+        ]
+      },
+      "bootstrap_macro_f1": {
+        "observed": 0.7797,
+        "ci95_low": 0.7299,
+        "ci95_high": 0.8245,
+        "reps": 2000,
+        "seed": 2026
+      },
+      "day9_reference": {
+        "model": "Complement NB (Day 9)",
+        "accuracy": 0.776,
+        "macro_f1": 0.757,
+        "source": "Day_9/results/run.log",
+        "per_class": {
+          "account": {
+            "precision": 0.62,
+            "recall": 0.7,
+            "f1": 0.66
+          },
+          "billing": {
+            "precision": 0.79,
+            "recall": 0.82,
+            "f1": 0.81
+          },
+          "shipping": {
+            "precision": 0.9,
+            "recall": 0.64,
+            "f1": 0.75
+          },
+          "technical": {
+            "precision": 0.8,
+            "recall": 0.84,
+            "f1": 0.82
+          }
+        }
+      },
+      "note": "This split was scored once in Day 9, so treat it as a consistency check, not a pristine holdout.",
+      "delta_vs_day9_macro_f1": 0.0227
+    },
+    "locked_test": {
+      "seed": 314,
+      "dev_rows": 1928,
+      "test_rows": 341,
+      "baseline": {
+        "accuracy": 0.7683,
+        "macro_f1": 0.7452,
+        "per_class": {
+          "account": {
+            "precision": 0.5882,
+            "recall": 0.7843,
+            "f1": 0.6723,
+            "support": 51
+          },
+          "billing": {
+            "precision": 0.8119,
+            "recall": 0.7387,
+            "f1": 0.7736,
+            "support": 111
+          },
+          "shipping": {
+            "precision": 0.7857,
+            "recall": 0.6346,
+            "f1": 0.7021,
+            "support": 52
+          },
+          "technical": {
+            "precision": 0.8231,
+            "recall": 0.8425,
+            "f1": 0.8327,
+            "support": 127
+          }
+        },
+        "confusion": {
+          "labels": [
+            "account",
+            "billing",
+            "shipping",
+            "technical"
+          ],
+          "matrix": [
+            [
+              40,
+              5,
+              2,
+              4
+            ],
+            [
+              13,
+              82,
+              3,
+              13
+            ],
+            [
+              9,
+              4,
+              33,
+              6
+            ],
+            [
+              6,
+              10,
+              4,
+              107
+            ]
+          ]
+        }
+      },
+      "final": {
+        "accuracy": 0.7713,
+        "macro_f1": 0.742,
+        "per_class": {
+          "account": {
+            "precision": 0.6167,
+            "recall": 0.7255,
+            "f1": 0.6667,
+            "support": 51
+          },
+          "billing": {
+            "precision": 0.7913,
+            "recall": 0.8198,
+            "f1": 0.8053,
+            "support": 111
+          },
+          "shipping": {
+            "precision": 0.775,
+            "recall": 0.5962,
+            "f1": 0.6739,
+            "support": 52
+          },
+          "technical": {
+            "precision": 0.8254,
+            "recall": 0.8189,
+            "f1": 0.8221,
+            "support": 127
+          }
+        }
+      },
+      "paired_delta": {
+        "observed": -0.0032,
+        "mean": -0.0026,
+        "ci95_low": -0.04,
+        "ci95_high": 0.0322,
+        "reps": 2000,
+        "seed": 2026
+      }
+    },
+    "test_evidence_summary": {
+      "historical_final_macro_f1": 0.7797,
+      "historical_day9_macro_f1": 0.757,
+      "historical_delta": 0.0227,
+      "locked_baseline_macro_f1": 0.7452,
+      "locked_final_macro_f1": 0.742,
+      "locked_delta": -0.0032,
+      "locked_ci95": [
+        -0.04,
+        0.0322
+      ]
+    }
+  },
+  "runtime_seconds": 27.6
+}
