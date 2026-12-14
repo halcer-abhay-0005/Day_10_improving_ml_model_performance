@@ -3,7 +3,7 @@
 - **Developer:** Abhay Gour
 - **Assignment:** Day 10 - Improving ML model performance
 - **Date:** 2026-12-14
-- **Repository:** local Git repository in this folder (see `git log -1` for the latest hash)
+- **Repository:** https://github.com/halcer-abhay-0005/Day_10_improving_ml_model_performance.git
 - **Pull Request:** N/A — no pull request created
 
 - **Topics learned:** bias/variance and learning curves; regularization and nested
